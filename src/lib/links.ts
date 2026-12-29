@@ -1,7 +1,7 @@
 import { version } from './tools'
 
 /** Links to the preview image need the full address. Change this if the site moves to another domain. */
-export const site = 'https://tuxbox-website.vercel.app'
+export const site = 'https://tuxbox.vercel.app'
 
 export const repository = 'https://github.com/henriqfranco/tuxbox'
 
