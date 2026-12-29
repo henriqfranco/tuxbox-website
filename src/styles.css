@@ -12,8 +12,6 @@
   --font-mono: 'Ubuntu Sans Mono Variable', monospace;
   --font-display: 'Archivo Variable', sans-serif;
   --color-amber: var(--amber);
-  --color-amber-ink: var(--amber-ink);
-  --color-groove: var(--groove);
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
@@ -38,55 +36,53 @@
   --radius-xl: calc(var(--radius) * 1.4);
 }
 
-/* The colors of the app, from crates/tuxbox/src/ui/theme.rs: a steel tool chest and one amber light. */
+/* The colors of the app, from crates/tuxbox/src/ui/theme.rs: a violet toolbox, a dark purple penguin and its amber
+   beak. Violet is for what you press or choose, and amber for what is open or lit. */
 :root {
-  --background: #f5f7f9;
-  --foreground: #1b2733;
+  --background: #f8f5fd;
+  --foreground: #2a1159;
   --card: #ffffff;
-  --card-foreground: #1b2733;
+  --card-foreground: #2a1159;
   --popover: #ffffff;
-  --popover-foreground: #1b2733;
-  --primary: #1b2733;
-  --primary-foreground: #f5f7f9;
-  --secondary: #ecf0f3;
-  --secondary-foreground: #1b2733;
-  --muted: #ecf0f3;
-  --muted-foreground: #5e6c7a;
-  --accent: #ecf0f3;
-  --accent-foreground: #1b2733;
-  --destructive: #c0362c;
-  --border: #dde3e9;
-  --input: #dde3e9;
-  --ring: #b87400;
-  --amber: #f0a020;
-  --amber-ink: #8a5600;
-  --groove: #c3ccd5;
+  --popover-foreground: #2a1159;
+  --primary: #660de3;
+  --primary-foreground: #ffffff;
+  --secondary: #efe9f9;
+  --secondary-foreground: #2a1159;
+  --muted: #efe9f9;
+  --muted-foreground: #6a5a87;
+  --accent: #efe9f9;
+  --accent-foreground: #2a1159;
+  --destructive: #c0302c;
+  --border: #e0d6f0;
+  --input: #e0d6f0;
+  --ring: #660de3;
+  --amber: #fcae07;
   --radius: 0.625rem;
 }
 
 .dark {
   color-scheme: dark;
-  --background: #1d2732;
-  --foreground: #e8edf2;
-  --card: #263340;
-  --card-foreground: #e8edf2;
-  --popover: #1d2732;
-  --popover-foreground: #e8edf2;
-  --primary: #e8edf2;
-  --primary-foreground: #151d26;
-  --secondary: #2c3844;
-  --secondary-foreground: #e8edf2;
-  --muted: #151d26;
-  --muted-foreground: #a3b0bd;
-  --accent: #2c3844;
-  --accent-foreground: #e8edf2;
-  --destructive: #f0796d;
-  --border: #36434f;
-  --input: #36434f;
-  --ring: #f5ae3d;
-  --amber: #f5ae3d;
-  --amber-ink: #f5ae3d;
-  --groove: #0b1118;
+  --background: #180f2c;
+  --foreground: #f1ecfb;
+  --card: #211638;
+  --card-foreground: #f1ecfb;
+  --popover: #211638;
+  --popover-foreground: #f1ecfb;
+  --primary: #8440f2;
+  --primary-foreground: #ffffff;
+  --secondary: #2e2345;
+  --secondary-foreground: #f1ecfb;
+  --muted: #110921;
+  --muted-foreground: #a898c8;
+  --accent: #2e2345;
+  --accent-foreground: #f1ecfb;
+  --destructive: #f5776d;
+  --border: #3a2b5c;
+  --input: #3a2b5c;
+  --ring: #c383f0;
+  /* The app has no such color. Its own violets are too faint for icons on a card. */
+  --unlit: #54407d;
 }
 
 @layer base {
@@ -100,7 +96,7 @@
     @apply flex min-h-svh flex-col bg-background text-foreground;
   }
   ::selection {
-    background: color-mix(in srgb, var(--amber) 40%, transparent);
+    background: color-mix(in srgb, var(--primary) 33%, transparent);
   }
 }
 
@@ -109,10 +105,14 @@
   font-stretch: 112%;
 }
 
-/* A tool-shaped hole in the foam of a drawer. The amber layer underneath shows when data-lit is set. */
+/* The front of the box in the logo. White is readable on all of it. */
+@utility front {
+  background-image: linear-gradient(90deg, #660de3, #a224ae);
+}
+
+/* A tool-shaped cut-out in the lining of the box. The light underneath comes on when data-lit is set. */
 @utility cutout {
-  color: var(--groove);
-  filter: drop-shadow(0 1px 0 rgb(255 255 255 / 0.14));
+  color: var(--unlit);
   transition:
     color 0.3s,
     filter 0.3s;

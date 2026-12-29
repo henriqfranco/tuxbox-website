@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "tools": [
     {
       "id": "download-video",
@@ -1048,7 +1048,7 @@
         {
           "key": "color",
           "label": "Color",
-          "values": "a color, such as #f0a020 (default #f0a020), with --background color"
+          "values": "a color, such as #f0a020 (default #fcae07), with --background color"
         },
         {
           "key": "crop",
@@ -2974,7 +2974,7 @@
     {
       "id": "hash-generator",
       "name": "Hash Generator",
-      "summary": "Make MD5 and SHA checksums, and compare them with the one you expect.",
+      "summary": "Make MD5 and SHA checksums, and check one you were given.",
       "category": "Developer",
       "input": "TEXT | FILE…",
       "files": [],

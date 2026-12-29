@@ -61,7 +61,7 @@ export function ToolSearch() {
                 key={id}
                 value={name}
                 keywords={[summary, category]}
-                className="gap-3 px-3 py-2.5 text-base data-selected:bg-amber/20"
+                className="gap-3 px-3 py-2.5 text-base data-selected:bg-primary/25"
                 onSelect={() => {
                   setOpen(false)
                   navigate({ to: '/tools/$toolId', params: { toolId: id } })

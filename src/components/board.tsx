@@ -2,6 +2,7 @@ import { Link } from '@tanstack/react-router'
 import { DownloadIcon } from 'lucide-react'
 import { useEffect, useState } from 'react'
 
+import logo from '@/assets/logo.webp'
 import { Button } from '@/components/ui/button'
 import { downloads } from '@/lib/links'
 import { opens, tools } from '@/lib/tools'
@@ -28,14 +29,14 @@ export function Board() {
 
   return (
     <section
-      className="dark grid grid-flow-dense auto-rows-[2.75rem] grid-cols-9 grid-rows-[auto] overflow-hidden bg-card px-2 pb-6 text-foreground sm:auto-rows-[4rem] sm:grid-cols-13 xl:auto-rows-[max(5rem,calc((100svh-5.5rem)/10))] xl:grid-cols-18 xl:grid-rows-none xl:px-6"
+      className="dark grid grid-flow-dense auto-rows-[2.75rem] grid-cols-9 grid-rows-[auto_auto] overflow-hidden bg-card px-2 pb-6 text-foreground sm:auto-rows-[4rem] sm:grid-cols-13 sm:grid-rows-[auto] xl:auto-rows-[minmax(max(5rem,calc((100svh-7rem)/10)),auto)] xl:grid-cols-18 xl:grid-rows-none xl:px-6 xl:pt-6"
       onDragOver={(event) => event.preventDefault()}
       onDrop={(event) => {
         event.preventDefault()
         if (event.dataTransfer.files.length) setFile(event.dataTransfer.files[0].name)
       }}
     >
-      <div className="col-span-full flex flex-col justify-center gap-6 px-3 py-12 sm:px-6 xl:col-span-9 xl:row-span-7 xl:py-0 xl:pr-12">
+      <div className="col-span-full flex flex-col justify-center gap-6 px-3 py-12 max-sm:pt-6 sm:col-span-9 sm:px-6 xl:row-span-6 xl:pt-0 xl:pr-12 xl:pb-4">
         <h1 className="heading text-[clamp(2.4rem,4.1vw,4.75rem)] leading-[1.02]">
           The tools you keep searching the web for, in one app
         </h1>
@@ -64,9 +65,9 @@ export function Board() {
             {samples.map((sample) => (
               <Button
                 key={sample}
-                variant="outline"
+                variant={sample === file ? 'default' : 'outline'}
                 aria-pressed={sample === file}
-                className="h-9 rounded-full px-3.5 font-normal aria-pressed:border-amber aria-pressed:text-amber"
+                className="h-9 rounded-full px-3.5 font-normal"
                 onClick={() => setFile(sample)}
               >
                 {sample}
@@ -75,6 +76,13 @@ export function Board() {
           </div>
         </div>
       </div>
+      <img
+        src={logo}
+        alt=""
+        width={800}
+        height={800}
+        className="col-span-full mx-3 mt-10 size-32 object-contain max-sm:order-first sm:col-span-4 sm:m-0 sm:size-full xl:col-span-3 xl:col-start-13 xl:row-span-3 xl:row-start-3 xl:h-0 xl:min-h-full"
+      />
       {tools.map((tool, index) => (
         <Link
           key={tool.id}

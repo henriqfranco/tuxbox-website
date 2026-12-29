@@ -132,7 +132,10 @@ Valid JSON. 14 bytes before, 13 bytes now.`}
         </div>
       </section>
 
-      <section id="download" className="scroll-mt-16 bg-amber [--ring:var(--foreground)] text-foreground">
+      <section
+        id="download"
+        className="front scroll-mt-16 text-white [--primary-foreground:var(--foreground)] [--primary:var(--amber)] [--ring:white]"
+      >
         <div className="px-5 py-24 sm:px-8 lg:px-12 lg:py-32">
           <h2 className="heading text-5xl lg:text-7xl">Get TuxBox {version}</h2>
           <div className="mt-14 grid gap-x-12 gap-y-14 md:grid-cols-3">
@@ -148,7 +151,7 @@ Valid JSON. 14 bytes before, 13 bytes now.`}
               Nothing to install. Unpack the ZIP file anywhere and open <code>tuxbox.exe</code>.
             </Download>
           </div>
-          <p className="mt-16 max-w-[70ch] border-t border-foreground/25 pt-6">
+          <p className="mt-16 max-w-[70ch] border-t border-white/25 pt-6">
             Some tools use other free programs, such as FFmpeg for video and LibreOffice for documents. When
             one is missing, TuxBox tells you and offers to install it.
           </p>

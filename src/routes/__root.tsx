@@ -15,7 +15,7 @@ export const Route = createRootRoute({
     meta: [
       { charSet: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      { name: 'theme-color', content: '#1d2732' },
+      { name: 'theme-color', content: '#180f2c' },
       // The preview that chats and social media show for a link to any page.
       { property: 'og:site_name', content: 'TuxBox' },
       { property: 'og:type', content: 'website' },
@@ -29,7 +29,7 @@ export const Route = createRootRoute({
       { name: 'twitter:card', content: 'summary_large_image' },
     ],
     links: [
-      { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
+      { rel: 'icon', type: 'image/png', href: '/favicon.png' },
       { rel: 'stylesheet', href: appCss },
       // Without these, the text jumps when its font arrives.
       { rel: 'preload', as: 'font', type: 'font/woff2', href: archivo, crossOrigin: 'anonymous' },
@@ -60,7 +60,7 @@ function Layout() {
     <>
       <header className="dark sticky top-0 z-40 flex h-16 items-center gap-2 border-b bg-background px-4 text-foreground sm:px-8 lg:px-12">
         <Link to="/" className="mr-auto flex items-center gap-2.5 text-lg font-medium">
-          <img src="/favicon.svg" alt="" width={32} height={32} />
+          <img src="/favicon.png" alt="" width={40} height={40} />
           TuxBox
         </Link>
         <nav className="hidden items-center gap-1 md:flex">
