@@ -83,7 +83,7 @@ function Layout() {
   )
 }
 
-function NotFound() {
+export function NotFound() {
   return (
     <section className="mx-auto max-w-2xl px-5 py-32">
       <h1 className="heading text-5xl">There’s nothing in this drawer</h1>

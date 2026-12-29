@@ -8,7 +8,10 @@ export default defineConfig({
   plugins: [
     tailwindcss(),
     // Every page is written as HTML at build time, so any static host can serve dist/client.
-    tanstackStart({ prerender: { enabled: true, crawlLinks: true } }),
+    tanstackStart({
+      prerender: { enabled: true, crawlLinks: true },
+      pages: [{ path: '/' }, { path: '/404', prerender: { outputPath: '/404.html' } }],
+    }),
     viteReact(),
   ],
 })
