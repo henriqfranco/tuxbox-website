@@ -1,0 +1,3296 @@
+{
+  "version": "0.1.0",
+  "tools": [
+    {
+      "id": "download-video",
+      "name": "Download Video",
+      "summary": "Download from YouTube, X, TikTok and many other sites.",
+      "category": "Video",
+      "input": "TEXT",
+      "files": null,
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "quality",
+          "label": "Quality",
+          "values": "best, 1080, 720, m4a, mp3 (default best)"
+        },
+        {
+          "key": "h264",
+          "label": "Prefer H.264, which plays everywhere",
+          "values": "true or false (default true), with --quality best or 1080 or 720"
+        },
+        {
+          "key": "language",
+          "label": "Audio language",
+          "values": "text, such as Original, or a code like pt"
+        }
+      ]
+    },
+    {
+      "id": "burn-in-subtitles",
+      "name": "Burn In Subtitles",
+      "summary": "Write captions into the picture, from an SRT file or from speech.",
+      "category": "Video",
+      "input": "FILE",
+      "files": [
+        "mp4",
+        "mov",
+        "m4v",
+        "mkv",
+        "webm",
+        "avi",
+        "mpg",
+        "mpeg",
+        "ts",
+        "mts",
+        "wmv",
+        "flv",
+        "3gp",
+        "ogv"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "source",
+          "label": "Captions",
+          "values": "file, speech (default file)"
+        },
+        {
+          "key": "subtitles",
+          "label": "Subtitle file",
+          "values": "a file (srt, vtt), with --source file"
+        },
+        {
+          "key": "language",
+          "label": "Spoken language",
+          "values": "auto, en, pt, es, fr, de, it, nl, pl, ru, tr, ar, hi, zh, ja, ko (default auto), with --source speech"
+        },
+        {
+          "key": "size",
+          "label": "Text size",
+          "values": "10 to 40 (default 18)"
+        },
+        {
+          "key": "position",
+          "label": "Position",
+          "values": "bottom, top (default bottom)"
+        },
+        {
+          "key": "look",
+          "label": "Look",
+          "values": "shadow, box (default shadow)"
+        }
+      ]
+    },
+    {
+      "id": "change-video-speed",
+      "name": "Change Speed",
+      "summary": "Play a video at another speed, with voices at their normal pitch.",
+      "category": "Video",
+      "input": "FILE…",
+      "files": [
+        "mp4",
+        "mov",
+        "m4v",
+        "mkv",
+        "webm",
+        "avi",
+        "mpg",
+        "mpeg",
+        "ts",
+        "mts",
+        "wmv",
+        "flv",
+        "3gp",
+        "ogv"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "speed",
+          "label": "Speed",
+          "values": "0.25 to 4 × (default 1.5)"
+        },
+        {
+          "key": "audio",
+          "label": "Sound",
+          "values": "natural, shift, mute (default natural)"
+        },
+        {
+          "key": "format",
+          "label": "Format",
+          "values": "mp4, mov, webm, m4v (default mp4)"
+        }
+      ]
+    },
+    {
+      "id": "extract-frames",
+      "name": "Extract Frames",
+      "summary": "Get single pictures out of a video.",
+      "category": "Video",
+      "input": "FILE…",
+      "files": [
+        "mp4",
+        "mov",
+        "m4v",
+        "mkv",
+        "webm",
+        "avi",
+        "mpg",
+        "mpeg",
+        "ts",
+        "mts",
+        "wmv",
+        "flv",
+        "3gp",
+        "ogv"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "mode",
+          "label": "Take",
+          "values": "every, even, single (default every)"
+        },
+        {
+          "key": "seconds",
+          "label": "Seconds between frames",
+          "values": "0.1 to 600 s (default 5), with --mode every"
+        },
+        {
+          "key": "count",
+          "label": "Number of frames",
+          "values": "1 to 1000 (default 10), with --mode even"
+        },
+        {
+          "key": "time",
+          "label": "Time of the frame",
+          "values": "0 to 86400 s (default 0), with --mode single"
+        },
+        {
+          "key": "format",
+          "label": "Format",
+          "values": "png, jpg, heic (default png)"
+        },
+        {
+          "key": "size",
+          "label": "Size",
+          "values": "original, 1080, 720 (default original)"
+        }
+      ]
+    },
+    {
+      "id": "record-screen",
+      "name": "Record Screen",
+      "summary": "Film a display, a window or part of the screen, with sound.",
+      "category": "Video",
+      "input": "",
+      "files": null,
+      "appOnly": true,
+      "settings": [
+        {
+          "key": "what",
+          "label": "Record",
+          "values": "display, window, area (default display)"
+        },
+        {
+          "key": "system",
+          "label": "System sound",
+          "values": "true or false (default true)"
+        },
+        {
+          "key": "microphone",
+          "label": "Microphone",
+          "values": "true or false (default false)"
+        },
+        {
+          "key": "pointer",
+          "label": "Show the pointer",
+          "values": "true or false (default true)"
+        },
+        {
+          "key": "size",
+          "label": "Resolution",
+          "values": "native, 1440, 1080, 720 (default native)"
+        },
+        {
+          "key": "fps",
+          "label": "Frames per second",
+          "values": "30, 60 (default 30)"
+        },
+        {
+          "key": "format",
+          "label": "Format",
+          "values": "mp4, mkv, mov (default mp4)"
+        }
+      ]
+    },
+    {
+      "id": "compress-video",
+      "name": "Compress Video",
+      "summary": "Make videos take much less space with little visible difference.",
+      "category": "Video",
+      "input": "FILE…",
+      "files": [
+        "mp4",
+        "mov",
+        "m4v",
+        "mkv",
+        "webm",
+        "avi",
+        "mpg",
+        "mpeg",
+        "ts",
+        "mts",
+        "wmv",
+        "flv",
+        "3gp",
+        "ogv"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "quality",
+          "label": "Quality",
+          "values": "small, balanced, high (default balanced)"
+        },
+        {
+          "key": "codec",
+          "label": "Codec",
+          "values": "h264, hevc (default h264)"
+        },
+        {
+          "key": "max",
+          "label": "Maximum size",
+          "values": "original, 1080, 720, 480 (default original)"
+        },
+        {
+          "key": "mute",
+          "label": "Remove the sound",
+          "values": "true or false (default false)"
+        },
+        {
+          "key": "hardware",
+          "label": "Use the graphics card",
+          "values": "true or false (default false)"
+        }
+      ]
+    },
+    {
+      "id": "convert-video",
+      "name": "Convert Video",
+      "summary": "Convert between MP4, MOV, WebM and M4V.",
+      "category": "Video",
+      "input": "FILE…",
+      "files": [
+        "mp4",
+        "mov",
+        "m4v",
+        "mkv",
+        "webm",
+        "avi",
+        "mpg",
+        "mpeg",
+        "ts",
+        "mts",
+        "wmv",
+        "flv",
+        "3gp",
+        "ogv"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "format",
+          "label": "Format",
+          "values": "mp4, mov, webm, m4v (default mp4)"
+        },
+        {
+          "key": "codec",
+          "label": "Codec",
+          "values": "h264, hevc (default h264), with --format mp4 or mov or m4v"
+        },
+        {
+          "key": "quality",
+          "label": "Quality",
+          "values": "small, balanced, high (default balanced)"
+        },
+        {
+          "key": "copy",
+          "label": "Only re-encode if it’s needed",
+          "values": "true or false (default true)"
+        }
+      ]
+    },
+    {
+      "id": "resize-video",
+      "name": "Resize Video",
+      "summary": "Give videos a new width and height.",
+      "category": "Video",
+      "input": "FILE…",
+      "files": [
+        "mp4",
+        "mov",
+        "m4v",
+        "mkv",
+        "webm",
+        "avi",
+        "mpg",
+        "mpeg",
+        "ts",
+        "mts",
+        "wmv",
+        "flv",
+        "3gp",
+        "ogv"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "size",
+          "label": "Size",
+          "values": "3840x2160, 1920x1080, 1280x720, 854x480, 1080x1080, 1080x1920, custom (default 1920x1080)"
+        },
+        {
+          "key": "width",
+          "label": "Width",
+          "values": "16 to 7680 px (default 1920), with --size custom"
+        },
+        {
+          "key": "height",
+          "label": "Height",
+          "values": "16 to 7680 px (default 1080), with --size custom"
+        },
+        {
+          "key": "fit",
+          "label": "If the shape differs",
+          "values": "fit, pad, crop, stretch (default fit)"
+        },
+        {
+          "key": "format",
+          "label": "Format",
+          "values": "mp4, mov, webm, m4v (default mp4)"
+        }
+      ]
+    },
+    {
+      "id": "crop-video",
+      "name": "Crop & Rotate Video",
+      "summary": "Cut off the edges of a video, turn it or mirror it.",
+      "category": "Video",
+      "input": "FILE",
+      "files": [
+        "mp4",
+        "mov",
+        "m4v",
+        "mkv",
+        "webm",
+        "avi",
+        "mpg",
+        "mpeg",
+        "ts",
+        "mts",
+        "wmv",
+        "flv",
+        "3gp",
+        "ogv"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "region",
+          "label": "Crop",
+          "values": "x,y,width,height, each from 0 to 1"
+        },
+        {
+          "key": "rotate",
+          "label": "Rotate",
+          "values": "0, 90, 270, 180 (default 0)"
+        },
+        {
+          "key": "flip_h",
+          "label": "Flip horizontally",
+          "values": "true or false (default false)"
+        },
+        {
+          "key": "flip_v",
+          "label": "Flip vertically",
+          "values": "true or false (default false)"
+        },
+        {
+          "key": "format",
+          "label": "Format",
+          "values": "mp4, mov, webm, m4v (default mp4)"
+        }
+      ]
+    },
+    {
+      "id": "media-info",
+      "name": "Media Info",
+      "summary": "Look inside a file: codec, resolution, bitrate, tags and more.",
+      "category": "Video",
+      "input": "FILE…",
+      "files": [
+        "mp4",
+        "mov",
+        "m4v",
+        "mkv",
+        "webm",
+        "avi",
+        "mpg",
+        "mpeg",
+        "ts",
+        "mts",
+        "wmv",
+        "flv",
+        "3gp",
+        "ogv",
+        "mp3",
+        "m4a",
+        "wav",
+        "flac",
+        "aiff",
+        "aif",
+        "ogg",
+        "opus",
+        "aac",
+        "wma",
+        "oga"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "format",
+          "label": "Report",
+          "values": "text, json (default text)"
+        }
+      ]
+    },
+    {
+      "id": "trim-video",
+      "name": "Trim Video",
+      "summary": "Keep one part of a video, in its original quality.",
+      "category": "Video",
+      "input": "FILE",
+      "files": [
+        "mp4",
+        "mov",
+        "m4v",
+        "mkv",
+        "webm",
+        "avi",
+        "mpg",
+        "mpeg",
+        "ts",
+        "mts",
+        "wmv",
+        "flv",
+        "3gp",
+        "ogv"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "range",
+          "label": "Keep",
+          "values": "start-end in seconds, such as 5-12.5"
+        },
+        {
+          "key": "exact",
+          "label": "Cut at the exact frame (re-encodes)",
+          "values": "true or false (default false)"
+        }
+      ]
+    },
+    {
+      "id": "merge-videos",
+      "name": "Merge Videos",
+      "summary": "Play clips one after another in a single file.",
+      "category": "Video",
+      "input": "FILE…",
+      "files": [
+        "mp4",
+        "mov",
+        "m4v",
+        "mkv",
+        "webm",
+        "avi",
+        "mpg",
+        "mpeg",
+        "ts",
+        "mts",
+        "wmv",
+        "flv",
+        "3gp",
+        "ogv"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "size",
+          "label": "Resolution",
+          "values": "first, 3840x2160, 1920x1080, 1280x720 (default first)"
+        }
+      ]
+    },
+    {
+      "id": "mute-video",
+      "name": "Mute Video",
+      "summary": "Take the sound out and leave the picture untouched.",
+      "category": "Video",
+      "input": "FILE…",
+      "files": [
+        "mp4",
+        "mov",
+        "m4v",
+        "mkv",
+        "webm",
+        "avi",
+        "mpg",
+        "mpeg",
+        "ts",
+        "mts",
+        "wmv",
+        "flv",
+        "3gp",
+        "ogv"
+      ],
+      "appOnly": false,
+      "settings": []
+    },
+    {
+      "id": "replace-audio",
+      "name": "Replace Audio",
+      "summary": "Give a video other sound, or mix something in with its own.",
+      "category": "Video",
+      "input": "FILE",
+      "files": [
+        "mp4",
+        "mov",
+        "m4v",
+        "mkv",
+        "webm",
+        "avi",
+        "mpg",
+        "mpeg",
+        "ts",
+        "mts",
+        "wmv",
+        "flv",
+        "3gp",
+        "ogv"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "track",
+          "label": "New sound",
+          "values": "a file (mp4, mov, m4v, mkv, webm, avi, mpg, mpeg, ts, mts, wmv, flv, 3gp, ogv, mp3, m4a, wav, flac, aiff, aif, ogg, opus, aac, wma, oga)"
+        },
+        {
+          "key": "length",
+          "label": "If it’s shorter",
+          "values": "loop, once (default loop)"
+        },
+        {
+          "key": "original",
+          "label": "Original sound",
+          "values": "0 to 100 % (default 0)"
+        }
+      ]
+    },
+    {
+      "id": "video-to-gif",
+      "name": "Video to GIF",
+      "summary": "Make smooth GIFs with good colors from a clip.",
+      "category": "Video",
+      "input": "FILE…",
+      "files": [
+        "mp4",
+        "mov",
+        "m4v",
+        "mkv",
+        "webm",
+        "avi",
+        "mpg",
+        "mpeg",
+        "ts",
+        "mts",
+        "wmv",
+        "flv",
+        "3gp",
+        "ogv"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "fps",
+          "label": "Frames per second",
+          "values": "10, 15, 24 (default 15)"
+        },
+        {
+          "key": "width",
+          "label": "Width",
+          "values": "320, 480, 640, 0 (default 480)"
+        },
+        {
+          "key": "loop",
+          "label": "Loop forever",
+          "values": "true or false (default true)"
+        },
+        {
+          "key": "part",
+          "label": "Only a part",
+          "values": "true or false (default false)"
+        },
+        {
+          "key": "start",
+          "label": "Start",
+          "values": "0 to 86400 s (default 0), with --part true"
+        },
+        {
+          "key": "duration",
+          "label": "Duration",
+          "values": "0.1 to 600 s (default 5), with --part true"
+        }
+      ]
+    },
+    {
+      "id": "clean-up-audio",
+      "name": "Clean Up Audio",
+      "summary": "Take hiss, hum and background noise out of speech.",
+      "category": "Audio",
+      "input": "FILE…",
+      "files": [
+        "mp4",
+        "mov",
+        "m4v",
+        "mkv",
+        "webm",
+        "avi",
+        "mpg",
+        "mpeg",
+        "ts",
+        "mts",
+        "wmv",
+        "flv",
+        "3gp",
+        "ogv",
+        "mp3",
+        "m4a",
+        "wav",
+        "flac",
+        "aiff",
+        "aif",
+        "ogg",
+        "opus",
+        "aac",
+        "wma",
+        "oga"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "strength",
+          "label": "Noise reduction",
+          "values": "light, medium, strong (default medium)"
+        },
+        {
+          "key": "voice",
+          "label": "Filter out low and high noise",
+          "values": "true or false (default true)"
+        },
+        {
+          "key": "loudness",
+          "label": "Even out loudness (−16 LUFS)",
+          "values": "true or false (default true)"
+        },
+        {
+          "key": "silence",
+          "label": "Remove silences (audio files only)",
+          "values": "true or false (default false)"
+        }
+      ]
+    },
+    {
+      "id": "record-audio",
+      "name": "Record Audio",
+      "summary": "Make a voice recording, and get it as text if you like.",
+      "category": "Audio",
+      "input": "",
+      "files": null,
+      "appOnly": true,
+      "settings": [
+        {
+          "key": "format",
+          "label": "Format",
+          "values": "m4a, wav (default m4a)"
+        },
+        {
+          "key": "channels",
+          "label": "Channels",
+          "values": "mono, stereo (default mono)"
+        }
+      ]
+    },
+    {
+      "id": "trim-audio",
+      "name": "Trim Audio",
+      "summary": "Keep the piece you want and drop the rest.",
+      "category": "Audio",
+      "input": "FILE",
+      "files": [
+        "mp3",
+        "m4a",
+        "wav",
+        "flac",
+        "aiff",
+        "aif",
+        "ogg",
+        "opus",
+        "aac",
+        "wma",
+        "oga"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "range",
+          "label": "Keep",
+          "values": "start-end in seconds, such as 5-12.5"
+        },
+        {
+          "key": "fade_in",
+          "label": "Fade in",
+          "values": "0 to 10 s (default 0)"
+        },
+        {
+          "key": "fade_out",
+          "label": "Fade out",
+          "values": "0 to 10 s (default 0)"
+        }
+      ]
+    },
+    {
+      "id": "extract-audio",
+      "name": "Extract Audio",
+      "summary": "Get the sound of a video as its own file.",
+      "category": "Audio",
+      "input": "FILE…",
+      "files": [
+        "mp4",
+        "mov",
+        "m4v",
+        "mkv",
+        "webm",
+        "avi",
+        "mpg",
+        "mpeg",
+        "ts",
+        "mts",
+        "wmv",
+        "flv",
+        "3gp",
+        "ogv"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "format",
+          "label": "Format",
+          "values": "m4a, mp3, wav, flac (default m4a)"
+        },
+        {
+          "key": "bitrate",
+          "label": "Bitrate",
+          "values": "128, 192, 256, 320 (default 192), with --format mp3 or m4a"
+        }
+      ]
+    },
+    {
+      "id": "convert-audio",
+      "name": "Convert Audio",
+      "summary": "Convert between MP3, M4A, WAV, FLAC and AIFF.",
+      "category": "Audio",
+      "input": "FILE…",
+      "files": [
+        "mp4",
+        "mov",
+        "m4v",
+        "mkv",
+        "webm",
+        "avi",
+        "mpg",
+        "mpeg",
+        "ts",
+        "mts",
+        "wmv",
+        "flv",
+        "3gp",
+        "ogv",
+        "mp3",
+        "m4a",
+        "wav",
+        "flac",
+        "aiff",
+        "aif",
+        "ogg",
+        "opus",
+        "aac",
+        "wma",
+        "oga"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "format",
+          "label": "Format",
+          "values": "mp3, m4a, wav, flac, aiff (default mp3)"
+        },
+        {
+          "key": "bitrate",
+          "label": "Bitrate",
+          "values": "128, 192, 256, 320 (default 192), with --format mp3 or m4a"
+        },
+        {
+          "key": "rate",
+          "label": "Sample rate",
+          "values": "original, 44100, 48000, 96000 (default original)"
+        }
+      ]
+    },
+    {
+      "id": "screenshot",
+      "name": "Screenshot",
+      "summary": "Take a picture of an area, a window, a display or a long page.",
+      "category": "Images",
+      "input": "",
+      "files": null,
+      "appOnly": true,
+      "settings": [
+        {
+          "key": "what",
+          "label": "Capture",
+          "values": "choose, screen, page (default choose)"
+        },
+        {
+          "key": "address",
+          "label": "Web address",
+          "values": "text, such as example.com, with --what page"
+        },
+        {
+          "key": "width",
+          "label": "As seen on a",
+          "values": "1280, 768, 390 (default 1280), with --what page"
+        },
+        {
+          "key": "delay",
+          "label": "Wait",
+          "values": "0, 3, 5, 10 (default 0), with --what choose or screen"
+        },
+        {
+          "key": "hide",
+          "label": "Hide TuxBox first",
+          "values": "true or false (default true), with --what choose or screen"
+        },
+        {
+          "key": "format",
+          "label": "Save as",
+          "values": "png, jpg (default png)"
+        }
+      ]
+    },
+    {
+      "id": "blur-faces",
+      "name": "Blur Faces",
+      "summary": "Hide every face in a photo behind a blur, pixels or a black box.",
+      "category": "Images",
+      "input": "FILE…",
+      "files": [
+        "jpg",
+        "jpeg",
+        "png",
+        "heic",
+        "heif",
+        "webp",
+        "avif",
+        "tif",
+        "tiff",
+        "gif",
+        "bmp",
+        "psd",
+        "dng",
+        "cr2",
+        "cr3",
+        "nef",
+        "arw",
+        "raf",
+        "orf",
+        "rw2"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "style",
+          "label": "Cover with",
+          "values": "blur, pixelate, black (default blur)"
+        },
+        {
+          "key": "strength",
+          "label": "Strength",
+          "values": "10 to 100 % (default 60), with --style blur or pixelate"
+        }
+      ]
+    },
+    {
+      "id": "beautify-screenshot",
+      "name": "Beautify Screenshot",
+      "summary": "Put a screenshot on a soft background, with a shadow around it.",
+      "category": "Images",
+      "input": "FILE…",
+      "files": [
+        "jpg",
+        "jpeg",
+        "png",
+        "heic",
+        "heif",
+        "webp",
+        "avif",
+        "tif",
+        "tiff",
+        "gif",
+        "bmp",
+        "psd",
+        "dng",
+        "cr2",
+        "cr3",
+        "nef",
+        "arw",
+        "raf",
+        "orf",
+        "rw2"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "background",
+          "label": "Background",
+          "values": "dusk, glacier, meadow, ember, slate, color, image, none (default dusk)"
+        },
+        {
+          "key": "color",
+          "label": "Color",
+          "values": "a color, such as #f0a020 (default #dfe7ee), with --background color"
+        },
+        {
+          "key": "image",
+          "label": "Image",
+          "values": "a file (jpg, jpeg, png, heic, heif, webp, avif, tif, tiff, gif, bmp, psd, dng, cr2, cr3, nef, arw, raf, orf, rw2), with --background image"
+        },
+        {
+          "key": "aspect",
+          "label": "Shape",
+          "values": "auto, 16:9, 4:3, 1:1, 4:5, 9:16 (default auto)"
+        },
+        {
+          "key": "padding",
+          "label": "Padding",
+          "values": "0 to 40 % (default 10)"
+        },
+        {
+          "key": "radius",
+          "label": "Corner radius",
+          "values": "0 to 10 % (default 2)"
+        },
+        {
+          "key": "shadow",
+          "label": "Shadow",
+          "values": "0 to 100 % (default 50)"
+        }
+      ]
+    },
+    {
+      "id": "remove-image-background",
+      "name": "Remove Background",
+      "summary": "Separate people and things from what is behind them.",
+      "category": "Images",
+      "input": "FILE…",
+      "files": [
+        "jpg",
+        "jpeg",
+        "png",
+        "heic",
+        "heif",
+        "webp",
+        "avif",
+        "tif",
+        "tiff",
+        "gif",
+        "bmp",
+        "psd",
+        "dng",
+        "cr2",
+        "cr3",
+        "nef",
+        "arw",
+        "raf",
+        "orf",
+        "rw2"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "background",
+          "label": "Background",
+          "values": "none, white, color (default none)"
+        },
+        {
+          "key": "color",
+          "label": "Color",
+          "values": "a color, such as #f0a020 (default #f0a020), with --background color"
+        },
+        {
+          "key": "crop",
+          "label": "Crop to the subject",
+          "values": "true or false (default false)"
+        }
+      ]
+    },
+    {
+      "id": "convert-images",
+      "name": "Convert Images",
+      "summary": "Convert between JPEG, PNG, HEIC, TIFF, WebP and AVIF.",
+      "category": "Images",
+      "input": "FILE…",
+      "files": [
+        "jpg",
+        "jpeg",
+        "png",
+        "heic",
+        "heif",
+        "webp",
+        "avif",
+        "tif",
+        "tiff",
+        "gif",
+        "bmp",
+        "psd",
+        "dng",
+        "cr2",
+        "cr3",
+        "nef",
+        "arw",
+        "raf",
+        "orf",
+        "rw2"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "format",
+          "label": "Format",
+          "values": "jpg, png, heic, tiff, webp, avif (default jpg)"
+        },
+        {
+          "key": "quality",
+          "label": "Quality",
+          "values": "10 to 100 % (default 90), with --format jpg or heic or webp or avif"
+        },
+        {
+          "key": "metadata",
+          "label": "Keep camera, date and location details",
+          "values": "true or false (default true)"
+        }
+      ]
+    },
+    {
+      "id": "compress-images",
+      "name": "Compress Images",
+      "summary": "Make pictures take less space and still look the same.",
+      "category": "Images",
+      "input": "FILE…",
+      "files": [
+        "jpg",
+        "jpeg",
+        "png",
+        "heic",
+        "heif",
+        "webp",
+        "avif",
+        "tif",
+        "tiff",
+        "gif",
+        "bmp",
+        "psd",
+        "dng",
+        "cr2",
+        "cr3",
+        "nef",
+        "arw",
+        "raf",
+        "orf",
+        "rw2"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "quality",
+          "label": "Quality",
+          "values": "low, medium, high (default medium)"
+        },
+        {
+          "key": "format",
+          "label": "Save as",
+          "values": "keep, jpg, webp, heic (default keep)"
+        },
+        {
+          "key": "metadata",
+          "label": "Keep camera, date and location details",
+          "values": "true or false (default true)"
+        }
+      ]
+    },
+    {
+      "id": "resize-images",
+      "name": "Resize Images",
+      "summary": "Set a new size in percent or pixels, for many pictures at once.",
+      "category": "Images",
+      "input": "FILE…",
+      "files": [
+        "jpg",
+        "jpeg",
+        "png",
+        "heic",
+        "heif",
+        "webp",
+        "avif",
+        "tif",
+        "tiff",
+        "gif",
+        "bmp",
+        "psd",
+        "dng",
+        "cr2",
+        "cr3",
+        "nef",
+        "arw",
+        "raf",
+        "orf",
+        "rw2"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "by",
+          "label": "Resize by",
+          "values": "longest, percent, size (default longest)"
+        },
+        {
+          "key": "longest",
+          "label": "Longest side",
+          "values": "16 to 20000 px (default 1600), with --by longest"
+        },
+        {
+          "key": "percent",
+          "label": "Percentage",
+          "values": "1 to 400 % (default 50), with --by percent"
+        },
+        {
+          "key": "width",
+          "label": "Width",
+          "values": "1 to 20000 px (default 1200), with --by size"
+        },
+        {
+          "key": "height",
+          "label": "Height",
+          "values": "1 to 20000 px (default 800), with --by size"
+        },
+        {
+          "key": "keep",
+          "label": "Keep proportions",
+          "values": "true or false (default true), with --by size"
+        },
+        {
+          "key": "enlarge",
+          "label": "Enlarge smaller images",
+          "values": "true or false (default false), with --by longest or size"
+        }
+      ]
+    },
+    {
+      "id": "rotate-images",
+      "name": "Rotate Images",
+      "summary": "Turn or mirror a whole batch of pictures.",
+      "category": "Images",
+      "input": "FILE…",
+      "files": [
+        "jpg",
+        "jpeg",
+        "png",
+        "heic",
+        "heif",
+        "webp",
+        "avif",
+        "tif",
+        "tiff",
+        "gif",
+        "bmp",
+        "psd",
+        "dng",
+        "cr2",
+        "cr3",
+        "nef",
+        "arw",
+        "raf",
+        "orf",
+        "rw2"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "turn",
+          "label": "Rotate",
+          "values": "90, 270, 180, 0 (default 90)"
+        },
+        {
+          "key": "flip_h",
+          "label": "Flip horizontally",
+          "values": "true or false (default false)"
+        },
+        {
+          "key": "flip_v",
+          "label": "Flip vertically",
+          "values": "true or false (default false)"
+        }
+      ]
+    },
+    {
+      "id": "remove-image-metadata",
+      "name": "Remove Metadata",
+      "summary": "Delete where, when and with which camera a photo was taken.",
+      "category": "Images",
+      "input": "FILE…",
+      "files": [
+        "jpg",
+        "jpeg",
+        "png",
+        "heic",
+        "heif",
+        "webp",
+        "avif",
+        "tif",
+        "tiff",
+        "gif",
+        "bmp",
+        "psd",
+        "dng",
+        "cr2",
+        "cr3",
+        "nef",
+        "arw",
+        "raf",
+        "orf",
+        "rw2"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "orientation",
+          "label": "Keep which way up they are",
+          "values": "true or false (default true)"
+        }
+      ]
+    },
+    {
+      "id": "color-picker",
+      "name": "Color Picker",
+      "summary": "Get the color under the pointer as HEX, RGB, HSL or code.",
+      "category": "Images",
+      "input": "FILE",
+      "files": [
+        "jpg",
+        "jpeg",
+        "png",
+        "heic",
+        "heif",
+        "webp",
+        "avif",
+        "tif",
+        "tiff",
+        "gif",
+        "bmp",
+        "psd",
+        "dng",
+        "cr2",
+        "cr3",
+        "nef",
+        "arw",
+        "raf",
+        "orf",
+        "rw2"
+      ],
+      "appOnly": true,
+      "settings": []
+    },
+    {
+      "id": "redact-image",
+      "name": "Redact Image",
+      "summary": "Hide parts of a picture so that nobody can bring them back.",
+      "category": "Images",
+      "input": "FILE",
+      "files": [
+        "jpg",
+        "jpeg",
+        "png",
+        "heic",
+        "heif",
+        "webp",
+        "avif",
+        "tif",
+        "tiff",
+        "gif",
+        "bmp",
+        "psd",
+        "dng",
+        "cr2",
+        "cr3",
+        "nef",
+        "arw",
+        "raf",
+        "orf",
+        "rw2"
+      ],
+      "appOnly": true,
+      "settings": [
+        {
+          "key": "style",
+          "label": "Cover with",
+          "values": "blur, pixelate, black (default blur)"
+        },
+        {
+          "key": "strength",
+          "label": "Strength",
+          "values": "10 to 100 % (default 60), with --style blur or pixelate"
+        }
+      ]
+    },
+    {
+      "id": "annotate-screenshot",
+      "name": "Annotate Screenshot",
+      "summary": "Point things out with arrows, boxes, text and numbers.",
+      "category": "Images",
+      "input": "FILE",
+      "files": [
+        "jpg",
+        "jpeg",
+        "png",
+        "heic",
+        "heif",
+        "webp",
+        "avif",
+        "tif",
+        "tiff",
+        "gif",
+        "bmp",
+        "psd",
+        "dng",
+        "cr2",
+        "cr3",
+        "nef",
+        "arw",
+        "raf",
+        "orf",
+        "rw2"
+      ],
+      "appOnly": true,
+      "settings": []
+    },
+    {
+      "id": "add-watermark",
+      "name": "Watermark",
+      "summary": "Mark photos, PDFs and videos with your name or logo.",
+      "category": "Images",
+      "input": "FILE…",
+      "files": [
+        "jpg",
+        "jpeg",
+        "png",
+        "heic",
+        "heif",
+        "webp",
+        "avif",
+        "tif",
+        "tiff",
+        "bmp",
+        "pdf",
+        "mp4",
+        "mov",
+        "m4v",
+        "mkv",
+        "webm"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "kind",
+          "label": "Watermark",
+          "values": "text, logo (default text)"
+        },
+        {
+          "key": "text",
+          "label": "Text",
+          "values": "text, such as © Your Name, with --kind text"
+        },
+        {
+          "key": "color",
+          "label": "Color",
+          "values": "a color, such as #f0a020 (default #ffffff), with --kind text"
+        },
+        {
+          "key": "logo",
+          "label": "Logo",
+          "values": "a file (png, jpg, jpeg, svg, webp), with --kind logo"
+        },
+        {
+          "key": "position",
+          "label": "Position",
+          "values": "top-left, top, top-right, center, bottom-left, bottom, bottom-right, tiled (default bottom-right)"
+        },
+        {
+          "key": "size",
+          "label": "Size",
+          "values": "1 to 50 % (default 5)"
+        },
+        {
+          "key": "margin",
+          "label": "Margin",
+          "values": "0 to 20 % (default 3)"
+        },
+        {
+          "key": "opacity",
+          "label": "Opacity",
+          "values": "5 to 100 % (default 70)"
+        }
+      ]
+    },
+    {
+      "id": "scan-document",
+      "name": "Scan Document",
+      "summary": "Turn photos of paper into one clean, straightened PDF.",
+      "category": "Docs",
+      "input": "FILE…",
+      "files": [
+        "jpg",
+        "jpeg",
+        "png",
+        "heic",
+        "heif",
+        "webp",
+        "avif",
+        "tif",
+        "tiff",
+        "gif",
+        "bmp",
+        "psd",
+        "dng",
+        "cr2",
+        "cr3",
+        "nef",
+        "arw",
+        "raf",
+        "orf",
+        "rw2"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "look",
+          "label": "Look",
+          "values": "color, gray, bw (default color)"
+        },
+        {
+          "key": "paper",
+          "label": "Page size",
+          "values": "a4, letter, fit (default a4)"
+        },
+        {
+          "key": "edges",
+          "label": "Find the paper and straighten it",
+          "values": "true or false (default true)"
+        },
+        {
+          "key": "searchable",
+          "label": "Make the text searchable",
+          "values": "true or false (default false)"
+        }
+      ]
+    },
+    {
+      "id": "redact-pdf",
+      "name": "Redact PDF",
+      "summary": "Black out text or areas, and delete what was underneath.",
+      "category": "Docs",
+      "input": "FILE",
+      "files": [
+        "pdf"
+      ],
+      "appOnly": true,
+      "settings": [
+        {
+          "key": "keep_text",
+          "label": "Keep other text selectable",
+          "values": "true or false (default true)"
+        }
+      ]
+    },
+    {
+      "id": "make-pdf-fillable",
+      "name": "Fill & Flatten Forms",
+      "summary": "Fill in PDF forms, make flat ones fillable, and flatten the answers.",
+      "category": "Docs",
+      "input": "FILE…",
+      "files": [
+        "pdf"
+      ],
+      "appOnly": false,
+      "settings": []
+    },
+    {
+      "id": "make-pdf-searchable",
+      "name": "Make PDF Searchable",
+      "summary": "Read scanned pages, so their text can be searched and copied.",
+      "category": "Docs",
+      "input": "FILE…",
+      "files": [
+        "pdf"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "existing",
+          "label": "Pages with text",
+          "values": "keep, again (default keep)"
+        },
+        {
+          "key": "language",
+          "label": "Language",
+          "values": "an ID, or empty for the default"
+        }
+      ]
+    },
+    {
+      "id": "pdf-to-word",
+      "name": "PDF to Word",
+      "summary": "Get an editable DOCX that keeps headings and lists.",
+      "category": "Docs",
+      "input": "FILE…",
+      "files": [
+        "pdf"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "format",
+          "label": "Format",
+          "values": "docx, rtf, txt (default docx)"
+        },
+        {
+          "key": "breaks",
+          "label": "Keep the page breaks",
+          "values": "true or false (default false)"
+        },
+        {
+          "key": "scans",
+          "label": "Read scanned pages",
+          "values": "true or false (default true)"
+        },
+        {
+          "key": "photos",
+          "label": "Include photos",
+          "values": "true or false (default true), with --format docx"
+        }
+      ]
+    },
+    {
+      "id": "sign-pdf",
+      "name": "Sign PDF",
+      "summary": "Put a drawn or typed signature anywhere on a page.",
+      "category": "Docs",
+      "input": "FILE",
+      "files": [
+        "pdf"
+      ],
+      "appOnly": true,
+      "settings": []
+    },
+    {
+      "id": "merge-pdfs",
+      "name": "Merge PDFs",
+      "summary": "Put PDFs and pictures together in one file.",
+      "category": "Docs",
+      "input": "FILE…",
+      "files": [
+        "pdf",
+        "jpg",
+        "jpeg",
+        "png",
+        "heic",
+        "heif",
+        "webp",
+        "avif",
+        "tif",
+        "tiff",
+        "gif",
+        "bmp"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "name",
+          "label": "File name",
+          "values": "text, such as Merged"
+        },
+        {
+          "key": "bookmarks",
+          "label": "Bookmark every file",
+          "values": "true or false (default false)"
+        }
+      ]
+    },
+    {
+      "id": "split-pdf",
+      "name": "Split PDF",
+      "summary": "Make several files out of one, by page or by range.",
+      "category": "Docs",
+      "input": "FILE…",
+      "files": [
+        "pdf"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "mode",
+          "label": "Split",
+          "values": "every, few, ranges (default every)"
+        },
+        {
+          "key": "count",
+          "label": "Pages per file",
+          "values": "2 to 500 (default 2), with --mode few"
+        },
+        {
+          "key": "ranges",
+          "label": "Ranges",
+          "values": "text, such as 1-3, 4-8, 9-, with --mode ranges"
+        }
+      ]
+    },
+    {
+      "id": "organize-pdf",
+      "name": "Organize PDF",
+      "summary": "Move, turn and delete pages while you look at them.",
+      "category": "Docs",
+      "input": "FILE",
+      "files": [
+        "pdf"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "order",
+          "label": "Pages",
+          "values": "pages in their new order, such as 3,1r90,2"
+        }
+      ]
+    },
+    {
+      "id": "delete-pdf-pages",
+      "name": "Delete Pages",
+      "summary": "Take pages out and keep the rest.",
+      "category": "Docs",
+      "input": "FILE",
+      "files": [
+        "pdf"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "pages",
+          "label": "Pages to delete",
+          "values": "pages, such as 1-3,8,10-"
+        }
+      ]
+    },
+    {
+      "id": "extract-pdf-pages",
+      "name": "Extract Pages",
+      "summary": "Copy some of the pages into a file of their own.",
+      "category": "Docs",
+      "input": "FILE",
+      "files": [
+        "pdf"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "pages",
+          "label": "Pages to keep",
+          "values": "pages, such as 1-3,8,10-"
+        },
+        {
+          "key": "separate",
+          "label": "Save each page as its own file",
+          "values": "true or false (default false)"
+        }
+      ]
+    },
+    {
+      "id": "images-to-pdf",
+      "name": "Images to PDF",
+      "summary": "Put pictures into one PDF, each on a page.",
+      "category": "Docs",
+      "input": "FILE…",
+      "files": [
+        "jpg",
+        "jpeg",
+        "png",
+        "heic",
+        "heif",
+        "webp",
+        "avif",
+        "tif",
+        "tiff",
+        "gif",
+        "bmp",
+        "psd",
+        "dng",
+        "cr2",
+        "cr3",
+        "nef",
+        "arw",
+        "raf",
+        "orf",
+        "rw2"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "paper",
+          "label": "Page size",
+          "values": "fit, a4, letter (default fit)"
+        },
+        {
+          "key": "orientation",
+          "label": "Orientation",
+          "values": "auto, portrait, landscape (default auto), with --paper a4 or letter"
+        },
+        {
+          "key": "margin",
+          "label": "Margin",
+          "values": "0 to 50 mm (default 0)"
+        }
+      ]
+    },
+    {
+      "id": "crop-pdf",
+      "name": "Crop PDF",
+      "summary": "Cut the edges off pages, or keep only the label you want to print.",
+      "category": "Docs",
+      "input": "FILE…",
+      "files": [
+        "pdf"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "mode",
+          "label": "Crop to",
+          "values": "area, size, trim (default area)"
+        },
+        {
+          "key": "region",
+          "label": "Area",
+          "values": "x,y,width,height, each from 0 to 1, with --mode area"
+        },
+        {
+          "key": "size",
+          "label": "Size",
+          "values": "288x432, 298x420, 420x595, 595x842 (default 288x432), with --mode size"
+        },
+        {
+          "key": "corner",
+          "label": "Starting from",
+          "values": "top-left, top-right, center (default top-left), with --mode size"
+        },
+        {
+          "key": "pages",
+          "label": "Pages",
+          "values": "text, such as All, or 1-3, 5"
+        }
+      ]
+    },
+    {
+      "id": "compress-pdf",
+      "name": "Compress PDF",
+      "summary": "Shrink a PDF by saving its pictures at a lower quality.",
+      "category": "Docs",
+      "input": "FILE…",
+      "files": [
+        "pdf"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "quality",
+          "label": "Quality",
+          "values": "low, medium, high (default medium)"
+        },
+        {
+          "key": "text",
+          "label": "Keep text selectable",
+          "values": "true or false (default true)"
+        }
+      ]
+    },
+    {
+      "id": "add-pdf-password",
+      "name": "Add Password",
+      "summary": "Lock a PDF, and choose whether it can be printed or copied.",
+      "category": "Docs",
+      "input": "FILE…",
+      "files": [
+        "pdf"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "password",
+          "label": "Password",
+          "values": "text"
+        },
+        {
+          "key": "print",
+          "label": "Allow printing",
+          "values": "true or false (default true)"
+        },
+        {
+          "key": "copy",
+          "label": "Allow copying",
+          "values": "true or false (default true)"
+        }
+      ]
+    },
+    {
+      "id": "remove-pdf-password",
+      "name": "Remove Password",
+      "summary": "Unlock a PDF whose password you know.",
+      "category": "Docs",
+      "input": "FILE…",
+      "files": [
+        "pdf"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "password",
+          "label": "Current password",
+          "values": "text"
+        }
+      ]
+    },
+    {
+      "id": "pdf-to-images",
+      "name": "PDF to Images",
+      "summary": "Turn each page into a PNG, JPEG or HEIC picture.",
+      "category": "Docs",
+      "input": "FILE…",
+      "files": [
+        "pdf"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "format",
+          "label": "Format",
+          "values": "png, jpg, heic (default png)"
+        },
+        {
+          "key": "dpi",
+          "label": "Resolution",
+          "values": "72, 150, 300 (default 150)"
+        }
+      ]
+    },
+    {
+      "id": "convert-documents",
+      "name": "Convert Documents",
+      "summary": "Convert between DOCX, ODT, RTF, HTML, text and Markdown.",
+      "category": "Docs",
+      "input": "FILE…",
+      "files": [
+        "docx",
+        "doc",
+        "odt",
+        "rtf",
+        "html",
+        "htm",
+        "txt",
+        "md",
+        "markdown"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "format",
+          "label": "Format",
+          "values": "docx, odt, rtf, html, txt, md, doc (default docx)"
+        }
+      ]
+    },
+    {
+      "id": "word-to-pdf",
+      "name": "Word to PDF",
+      "summary": "Make PDFs from DOCX, ODT, RTF and text files.",
+      "category": "Docs",
+      "input": "FILE…",
+      "files": [
+        "docx",
+        "doc",
+        "odt",
+        "rtf",
+        "html",
+        "htm",
+        "txt",
+        "md",
+        "markdown"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "paper",
+          "label": "Paper",
+          "values": "keep, a4, letter (default keep)"
+        }
+      ]
+    },
+    {
+      "id": "powerpoint-to-pdf",
+      "name": "PowerPoint to PDF",
+      "summary": "Make PDFs from presentations, with or without the notes.",
+      "category": "Docs",
+      "input": "FILE…",
+      "files": [
+        "pptx",
+        "ppt",
+        "odp",
+        "pps",
+        "ppsx",
+        "key"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "notes",
+          "label": "Include presenter notes",
+          "values": "true or false (default false)"
+        }
+      ]
+    },
+    {
+      "id": "excel-to-pdf",
+      "name": "Excel to PDF",
+      "summary": "Make PDFs from XLSX, ODS and CSV files.",
+      "category": "Docs",
+      "input": "FILE…",
+      "files": [
+        "xlsx",
+        "xls",
+        "ods",
+        "csv",
+        "tsv",
+        "numbers"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "paper",
+          "label": "Paper",
+          "values": "keep, a4, letter (default keep)"
+        }
+      ]
+    },
+    {
+      "id": "web-page-to-pdf",
+      "name": "Web Page to PDF",
+      "summary": "Keep a copy of a website, split into pages or in one piece.",
+      "category": "Docs",
+      "input": "TEXT | FILE…",
+      "files": [
+        "html",
+        "htm",
+        "mhtml",
+        "url",
+        "desktop",
+        "webloc"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "layout",
+          "label": "Layout",
+          "values": "pages, long (default pages)"
+        },
+        {
+          "key": "paper",
+          "label": "Paper",
+          "values": "a4, letter (default a4), with --layout pages"
+        }
+      ]
+    },
+    {
+      "id": "markdown-to-pdf",
+      "name": "Markdown to PDF",
+      "summary": "Make neatly set PDFs from Markdown files.",
+      "category": "Docs",
+      "input": "FILE…",
+      "files": [
+        "md",
+        "markdown",
+        "txt"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "style",
+          "label": "Style",
+          "values": "clean, github (default clean)"
+        },
+        {
+          "key": "paper",
+          "label": "Paper",
+          "values": "a4, letter (default a4)"
+        }
+      ]
+    },
+    {
+      "id": "transcribe",
+      "name": "Transcribe",
+      "summary": "Get what is said in a recording or video as text, with times.",
+      "category": "Text & Speech",
+      "input": "FILE…",
+      "files": [
+        "mp4",
+        "mov",
+        "m4v",
+        "mkv",
+        "webm",
+        "avi",
+        "mpg",
+        "mpeg",
+        "ts",
+        "mts",
+        "wmv",
+        "flv",
+        "3gp",
+        "ogv",
+        "mp3",
+        "m4a",
+        "wav",
+        "flac",
+        "aiff",
+        "aif",
+        "ogg",
+        "opus",
+        "aac",
+        "wma",
+        "oga"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "language",
+          "label": "Spoken language",
+          "values": "auto, en, pt, es, fr, de, it, nl, pl, ru, tr, ar, hi, zh, ja, ko (default auto)"
+        },
+        {
+          "key": "format",
+          "label": "Save as",
+          "values": "txt, times, srt (default txt)"
+        }
+      ]
+    },
+    {
+      "id": "summarize",
+      "name": "Summarize",
+      "summary": "Summarize text and documents with a language model on this computer.",
+      "category": "Text & Speech",
+      "input": "TEXT | FILE…",
+      "files": [
+        "pdf",
+        "docx",
+        "doc",
+        "odt",
+        "rtf",
+        "html",
+        "htm",
+        "txt",
+        "md",
+        "markdown",
+        "csv",
+        "json",
+        "srt",
+        "vtt",
+        "log"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "length",
+          "label": "Length",
+          "values": "short, medium, detailed (default medium)"
+        },
+        {
+          "key": "style",
+          "label": "Style",
+          "values": "paragraph, points, tldr (default paragraph)"
+        },
+        {
+          "key": "model",
+          "label": "Model",
+          "values": "an ID, or empty for the default"
+        }
+      ]
+    },
+    {
+      "id": "extract-text",
+      "name": "Extract Text",
+      "summary": "Get the text out of pictures and scans.",
+      "category": "Text & Speech",
+      "input": "FILE…",
+      "files": [
+        "pdf",
+        "jpg",
+        "jpeg",
+        "png",
+        "heic",
+        "heif",
+        "webp",
+        "avif",
+        "tif",
+        "tiff",
+        "gif",
+        "bmp"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "language",
+          "label": "Language",
+          "values": "an ID, or empty for the default"
+        }
+      ]
+    },
+    {
+      "id": "capture-text",
+      "name": "Capture Text",
+      "summary": "Copy text that can’t be selected, straight from the screen.",
+      "category": "Text & Speech",
+      "input": "FILE…",
+      "files": [
+        "jpg",
+        "jpeg",
+        "png",
+        "heic",
+        "heif",
+        "webp",
+        "avif",
+        "tif",
+        "tiff",
+        "gif",
+        "bmp",
+        "psd",
+        "dng",
+        "cr2",
+        "cr3",
+        "nef",
+        "arw",
+        "raf",
+        "orf",
+        "rw2"
+      ],
+      "appOnly": true,
+      "settings": [
+        {
+          "key": "language",
+          "label": "Language",
+          "values": "an ID, or empty for the default"
+        },
+        {
+          "key": "copy",
+          "label": "Copy the text right away",
+          "values": "true or false (default true)"
+        },
+        {
+          "key": "hide",
+          "label": "Hide TuxBox first",
+          "values": "true or false (default true)"
+        }
+      ]
+    },
+    {
+      "id": "translate",
+      "name": "Translate",
+      "summary": "Put text, documents and subtitles into another language.",
+      "category": "Text & Speech",
+      "input": "TEXT | FILE…",
+      "files": [
+        "pdf",
+        "docx",
+        "doc",
+        "odt",
+        "rtf",
+        "html",
+        "htm",
+        "txt",
+        "md",
+        "markdown",
+        "csv",
+        "json",
+        "srt",
+        "vtt",
+        "log"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "from",
+          "label": "From",
+          "values": "auto, English, Portuguese, Spanish, French, German, Italian, Dutch, Polish, Ukrainian, Russian, Turkish, Arabic, Hindi, Chinese, Japanese, Korean (default auto)"
+        },
+        {
+          "key": "to",
+          "label": "To",
+          "values": "English, Portuguese, Spanish, French, German, Italian, Dutch, Polish, Ukrainian, Russian, Turkish, Arabic, Hindi, Chinese, Japanese, Korean (default English)"
+        },
+        {
+          "key": "model",
+          "label": "Model",
+          "values": "an ID, or empty for the default"
+        }
+      ]
+    },
+    {
+      "id": "text-to-speech",
+      "name": "Text to Speech",
+      "summary": "Have text, documents and PDFs read aloud, or save it as audio.",
+      "category": "Text & Speech",
+      "input": "TEXT | FILE…",
+      "files": [
+        "pdf",
+        "docx",
+        "doc",
+        "odt",
+        "rtf",
+        "html",
+        "htm",
+        "txt",
+        "md",
+        "markdown",
+        "csv",
+        "json",
+        "srt",
+        "vtt",
+        "log"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "voice",
+          "label": "Voice",
+          "values": "an ID, or empty for the default"
+        },
+        {
+          "key": "speed",
+          "label": "Speed",
+          "values": "0.5 to 2.5 × (default 1)"
+        },
+        {
+          "key": "pitch",
+          "label": "Pitch",
+          "values": "0 to 99 (default 50)"
+        },
+        {
+          "key": "format",
+          "label": "Then",
+          "values": "play, mp3, m4a, wav (default play)"
+        }
+      ]
+    },
+    {
+      "id": "ask-a-document",
+      "name": "Ask a Document",
+      "summary": "Ask about a document. The answers name the pages they come from.",
+      "category": "Text & Speech",
+      "input": "FILE",
+      "files": [
+        "pdf",
+        "docx",
+        "doc",
+        "odt",
+        "rtf",
+        "html",
+        "htm",
+        "txt",
+        "md",
+        "markdown",
+        "csv",
+        "json",
+        "srt",
+        "vtt",
+        "log"
+      ],
+      "appOnly": true,
+      "settings": [
+        {
+          "key": "model",
+          "label": "Model",
+          "values": "an ID, or empty for the default"
+        }
+      ]
+    },
+    {
+      "id": "word-counter",
+      "name": "Word Counter",
+      "summary": "See how long a text is, in words, characters and sentences.",
+      "category": "Text & Speech",
+      "input": "TEXT | FILE…",
+      "files": [
+        "pdf",
+        "docx",
+        "doc",
+        "odt",
+        "rtf",
+        "html",
+        "htm",
+        "txt",
+        "md",
+        "markdown",
+        "csv",
+        "json",
+        "srt",
+        "vtt",
+        "log"
+      ],
+      "appOnly": false,
+      "settings": []
+    },
+    {
+      "id": "case-converter",
+      "name": "Case Converter",
+      "summary": "Switch between UPPERCASE, Title Case, camelCase, snake_case and more.",
+      "category": "Text & Speech",
+      "input": "TEXT",
+      "files": null,
+      "appOnly": false,
+      "settings": []
+    },
+    {
+      "id": "qr-code",
+      "name": "QR Code",
+      "summary": "Make a code for a link, text or Wi-Fi, or read one from a picture.",
+      "category": "Files",
+      "input": "TEXT | FILE…",
+      "files": [
+        "jpg",
+        "jpeg",
+        "png",
+        "heic",
+        "heif",
+        "webp",
+        "avif",
+        "tif",
+        "tiff",
+        "gif",
+        "bmp",
+        "psd",
+        "dng",
+        "cr2",
+        "cr3",
+        "nef",
+        "arw",
+        "raf",
+        "orf",
+        "rw2"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "kind",
+          "label": "Kind",
+          "values": "text, wifi (default text)"
+        },
+        {
+          "key": "network",
+          "label": "Network name",
+          "values": "text, such as Home, with --kind wifi"
+        },
+        {
+          "key": "password",
+          "label": "Password",
+          "values": "text, with --kind wifi"
+        },
+        {
+          "key": "security",
+          "label": "Security",
+          "values": "WPA, WEP, nopass (default WPA), with --kind wifi"
+        },
+        {
+          "key": "hidden",
+          "label": "Hidden network",
+          "values": "true or false (default false), with --kind wifi"
+        },
+        {
+          "key": "format",
+          "label": "Save as",
+          "values": "png, svg (default png)"
+        },
+        {
+          "key": "size",
+          "label": "Size",
+          "values": "128 to 4096 px (default 1024)"
+        },
+        {
+          "key": "color",
+          "label": "Color",
+          "values": "a color, such as #f0a020 (default #000000)"
+        },
+        {
+          "key": "background",
+          "label": "Background",
+          "values": "a color, such as #f0a020 (default #ffffff)"
+        },
+        {
+          "key": "correction",
+          "label": "Still works when damaged",
+          "values": "L, M, Q, H (default M)"
+        }
+      ]
+    },
+    {
+      "id": "batch-rename",
+      "name": "Batch Rename",
+      "summary": "Give many files new names, and look them over before you apply them.",
+      "category": "Files",
+      "input": "FILE…",
+      "files": [],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "mode",
+          "label": "Change",
+          "values": "replace, add, format, case (default replace)"
+        },
+        {
+          "key": "find",
+          "label": "Find",
+          "values": "text, such as IMG_, with --mode replace"
+        },
+        {
+          "key": "replace",
+          "label": "Replace with",
+          "values": "text, with --mode replace"
+        },
+        {
+          "key": "regex",
+          "label": "Use a pattern (regex)",
+          "values": "true or false (default false), with --mode replace"
+        },
+        {
+          "key": "ignore_case",
+          "label": "Ignore upper and lower case",
+          "values": "true or false (default false), with --mode replace"
+        },
+        {
+          "key": "before",
+          "label": "Before the name",
+          "values": "text, with --mode add"
+        },
+        {
+          "key": "after",
+          "label": "After the name",
+          "values": "text, with --mode add"
+        },
+        {
+          "key": "pattern",
+          "label": "New name",
+          "values": "text, such as Trip {n} (default {name} {n}), with --mode format"
+        },
+        {
+          "key": "start",
+          "label": "Start at",
+          "values": "0 to 1000000 (default 1), with --mode format"
+        },
+        {
+          "key": "digits",
+          "label": "Digits",
+          "values": "1 to 8 (default 2), with --mode format"
+        },
+        {
+          "key": "case",
+          "label": "Letters",
+          "values": "lower, upper, title, dashes (default lower), with --mode case"
+        },
+        {
+          "key": "sort",
+          "label": "Order",
+          "values": "given, name, date (default given)"
+        }
+      ]
+    },
+    {
+      "id": "find-duplicates",
+      "name": "Find Duplicates",
+      "summary": "Find files with the same content and move the extra copies to the Trash.",
+      "category": "Files",
+      "input": "FILE…",
+      "files": [],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "keep",
+          "label": "Keep",
+          "values": "oldest, newest, shortest, folder (default oldest)"
+        },
+        {
+          "key": "folder",
+          "label": "Folder to keep",
+          "values": "a folder, with --keep folder"
+        },
+        {
+          "key": "smallest",
+          "label": "Skip files under",
+          "values": "0 to 1000 MB (default 0.1)"
+        },
+        {
+          "key": "hidden",
+          "label": "Include hidden files",
+          "values": "true or false (default false)"
+        },
+        {
+          "key": "trash",
+          "label": "Move the extra copies to the Trash",
+          "values": "true or false (default false)"
+        }
+      ]
+    },
+    {
+      "id": "zip-unzip",
+      "name": "Zip & Unzip",
+      "summary": "Open ZIP, 7z, RAR, TAR and other archives, or create protected ones.",
+      "category": "Files",
+      "input": "FILE…",
+      "files": [],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "mode",
+          "label": "I want to",
+          "values": "extract, create (default extract)"
+        },
+        {
+          "key": "password",
+          "label": "Password",
+          "values": "text"
+        },
+        {
+          "key": "format",
+          "label": "Format",
+          "values": "zip, 7z, tar.gz (default zip), with --mode create"
+        },
+        {
+          "key": "name",
+          "label": "Name",
+          "values": "text, such as Archive, with --mode create"
+        }
+      ]
+    },
+    {
+      "id": "organize-downloads",
+      "name": "Organize Downloads",
+      "summary": "Sort your downloads into folders by website, kind or month.",
+      "category": "Files",
+      "input": "",
+      "files": null,
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "folder",
+          "label": "Folder",
+          "values": "a folder"
+        },
+        {
+          "key": "by",
+          "label": "Sort by",
+          "values": "source, kind, month (default source)"
+        }
+      ]
+    },
+    {
+      "id": "network-speed-test",
+      "name": "Network Speed Test",
+      "summary": "Measure download, upload and how well calls hold up under load.",
+      "category": "System",
+      "input": "",
+      "files": null,
+      "appOnly": false,
+      "settings": []
+    },
+    {
+      "id": "clipboard-history",
+      "name": "Clipboard History",
+      "summary": "Find and reuse what you copied: text, links, pictures and files.",
+      "category": "System",
+      "input": "",
+      "files": null,
+      "appOnly": true,
+      "settings": []
+    },
+    {
+      "id": "storage-explorer",
+      "name": "Storage Explorer",
+      "summary": "Find out what your disk is full of, and clear out what you can.",
+      "category": "System",
+      "input": "",
+      "files": null,
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "folder",
+          "label": "Folder",
+          "values": "a folder"
+        }
+      ]
+    },
+    {
+      "id": "wifi-password",
+      "name": "Wi-Fi Password & QR",
+      "summary": "Look up a saved Wi-Fi password, or let guests scan it as a code.",
+      "category": "System",
+      "input": "",
+      "files": null,
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "network",
+          "label": "Network",
+          "values": "an ID, or empty for the default"
+        }
+      ]
+    },
+    {
+      "id": "disk-speed-test",
+      "name": "Disk Speed Test",
+      "summary": "Measure how fast a drive reads and writes, and what that’s good for.",
+      "category": "System",
+      "input": "",
+      "files": null,
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "folder",
+          "label": "Folder on the drive",
+          "values": "a folder"
+        },
+        {
+          "key": "size",
+          "label": "Test file",
+          "values": "1, 2, 5 (default 1)"
+        }
+      ]
+    },
+    {
+      "id": "battery-health",
+      "name": "Battery Health",
+      "summary": "Check battery wear and cycles, and the charge of mice and headphones.",
+      "category": "System",
+      "input": "",
+      "files": null,
+      "appOnly": false,
+      "settings": []
+    },
+    {
+      "id": "keep-awake",
+      "name": "Keep Awake",
+      "summary": "Don’t let this computer go to sleep for a while.",
+      "category": "System",
+      "input": "",
+      "files": null,
+      "appOnly": true,
+      "settings": [
+        {
+          "key": "duration",
+          "label": "For",
+          "values": "0, 30, 60, 120, 300, time (default 0)"
+        },
+        {
+          "key": "until",
+          "label": "Until",
+          "values": "text, such as 18:30, with --duration time"
+        },
+        {
+          "key": "display",
+          "label": "Keep the display on",
+          "values": "true or false (default true)"
+        },
+        {
+          "key": "plugged",
+          "label": "Only while plugged in",
+          "values": "true or false (default false)"
+        }
+      ]
+    },
+    {
+      "id": "uninstall-app",
+      "name": "Uninstall App",
+      "summary": "Remove an app and the settings, caches and data it left.",
+      "category": "System",
+      "input": "",
+      "files": null,
+      "appOnly": true,
+      "settings": []
+    },
+    {
+      "id": "presentation-mode",
+      "name": "Presentation Mode",
+      "summary": "Hide icons, the dock and notifications while you share your screen.",
+      "category": "System",
+      "input": "",
+      "files": null,
+      "appOnly": true,
+      "settings": [
+        {
+          "key": "icons",
+          "label": "Hide desktop icons",
+          "values": "true or false (default true)"
+        },
+        {
+          "key": "dock",
+          "label": "Hide the dock",
+          "values": "true or false (default true)"
+        },
+        {
+          "key": "notifications",
+          "label": "Silence notifications",
+          "values": "true or false (default true)"
+        },
+        {
+          "key": "awake",
+          "label": "Keep the display on",
+          "values": "true or false (default true)"
+        }
+      ]
+    },
+    {
+      "id": "clean-keyboard",
+      "name": "Clean Keyboard",
+      "summary": "Lock the keyboard while you wipe it.",
+      "category": "System",
+      "input": "",
+      "files": null,
+      "appOnly": true,
+      "settings": [
+        {
+          "key": "seconds",
+          "label": "For",
+          "values": "30, 60, 120 (default 30)"
+        },
+        {
+          "key": "touchpad",
+          "label": "Lock the touchpad too",
+          "values": "true or false (default false)"
+        }
+      ]
+    },
+    {
+      "id": "dead-pixel-test",
+      "name": "Dead Pixel Test",
+      "summary": "Fill the screen with solid colors to find stuck pixels and dirt.",
+      "category": "System",
+      "input": "",
+      "files": null,
+      "appOnly": true,
+      "settings": []
+    },
+    {
+      "id": "eject-disks",
+      "name": "Eject All Disks",
+      "summary": "Safely remove every USB drive, card and disc at once.",
+      "category": "System",
+      "input": "",
+      "files": null,
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "disk",
+          "label": "Drive",
+          "values": "an ID, or empty for the default"
+        }
+      ]
+    },
+    {
+      "id": "login-items",
+      "name": "Login & Background Items",
+      "summary": "See what starts by itself, who put it there, and turn it off.",
+      "category": "System",
+      "input": "",
+      "files": null,
+      "appOnly": true,
+      "settings": []
+    },
+    {
+      "id": "fix-app",
+      "name": "Fix an App That Won’t Open",
+      "summary": "Find out why a downloaded app doesn’t start, and fix it.",
+      "category": "System",
+      "input": "FILE…",
+      "files": [],
+      "appOnly": false,
+      "settings": []
+    },
+    {
+      "id": "reset-permissions",
+      "name": "Reset App Permissions",
+      "summary": "Make apps ask again for the camera, location, screen and more.",
+      "category": "System",
+      "input": "",
+      "files": null,
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "app",
+          "label": "App",
+          "values": "an ID, or empty for the default"
+        },
+        {
+          "key": "kind",
+          "label": "Permission",
+          "values": "all, devices, location, screenshot, screencast, remote-desktop, notifications, background, wallpaper (default all)"
+        }
+      ]
+    },
+    {
+      "id": "hidden-settings",
+      "name": "Hidden Settings",
+      "summary": "Useful desktop options that the Settings app doesn’t show.",
+      "category": "System",
+      "input": "",
+      "files": null,
+      "appOnly": true,
+      "settings": []
+    },
+    {
+      "id": "display-control",
+      "name": "Display Control",
+      "summary": "Set brightness, contrast and volume on connected monitors.",
+      "category": "System",
+      "input": "",
+      "files": null,
+      "appOnly": true,
+      "settings": []
+    },
+    {
+      "id": "mouse-fixes",
+      "name": "Mouse Fixes",
+      "summary": "Set scroll direction and speed separately for the mouse and touchpad.",
+      "category": "System",
+      "input": "",
+      "files": null,
+      "appOnly": true,
+      "settings": []
+    },
+    {
+      "id": "json-formatter",
+      "name": "JSON Formatter",
+      "summary": "Format, minify and check JSON. Errors show their line and column.",
+      "category": "Developer",
+      "input": "TEXT | FILE…",
+      "files": [
+        "json",
+        "geojson",
+        "webmanifest",
+        "txt"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "indent",
+          "label": "Layout",
+          "values": "2, 4, tab, none (default 2)"
+        },
+        {
+          "key": "sort",
+          "label": "Sort keys",
+          "values": "true or false (default false)"
+        }
+      ]
+    },
+    {
+      "id": "base64-hex",
+      "name": "Base64, Hex & Binary",
+      "summary": "Encode and decode text and files as Base64, hex or binary.",
+      "category": "Developer",
+      "input": "TEXT | FILE…",
+      "files": [],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "mode",
+          "label": "Direction",
+          "values": "encode, decode (default encode)"
+        },
+        {
+          "key": "format",
+          "label": "Format",
+          "values": "base64, hex, binary (default base64)"
+        },
+        {
+          "key": "url",
+          "label": "Safe for links",
+          "values": "true or false (default false), with --format base64"
+        },
+        {
+          "key": "wrap",
+          "label": "Wrap lines",
+          "values": "0, 64, 76 (default 0), with --mode encode"
+        },
+        {
+          "key": "data_uri",
+          "label": "As a data URI",
+          "values": "true or false (default false), with --mode encode"
+        }
+      ]
+    },
+    {
+      "id": "hash-generator",
+      "name": "Hash Generator",
+      "summary": "Make MD5 and SHA checksums, and compare them with the one you expect.",
+      "category": "Developer",
+      "input": "TEXT | FILE…",
+      "files": [],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "expected",
+          "label": "Expected hash",
+          "values": "text, such as Paste a hash to compare"
+        }
+      ]
+    },
+    {
+      "id": "uuid-generator",
+      "name": "UUID Generator",
+      "summary": "Create random or time-ordered UUIDs, or look inside an existing one.",
+      "category": "Developer",
+      "input": "TEXT",
+      "files": null,
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "version",
+          "label": "Version",
+          "values": "4, 7 (default 4)"
+        },
+        {
+          "key": "count",
+          "label": "How many",
+          "values": "1 to 10000 (default 5)"
+        },
+        {
+          "key": "style",
+          "label": "Style",
+          "values": "plain, upper, compact (default plain)"
+        }
+      ]
+    },
+    {
+      "id": "jwt-decoder",
+      "name": "JWT Decoder",
+      "summary": "Read the claims and dates in a token, and check its signature.",
+      "category": "Developer",
+      "input": "TEXT",
+      "files": null,
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "secret",
+          "label": "Secret, to check the signature",
+          "values": "text"
+        }
+      ]
+    },
+    {
+      "id": "timestamp-converter",
+      "name": "Timestamp Converter",
+      "summary": "Convert between Unix time and readable dates in any time zone.",
+      "category": "Developer",
+      "input": "TEXT",
+      "files": null,
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "zone",
+          "label": "Time zone",
+          "values": "an ID, or empty for the default"
+        }
+      ]
+    },
+    {
+      "id": "diff-checker",
+      "name": "Diff Checker",
+      "summary": "Compare two texts and see what changed, down to the word.",
+      "category": "Developer",
+      "input": "TEXT | FILE…",
+      "files": [],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "other",
+          "label": "Changed text",
+          "values": "text, such as Paste the changed version"
+        },
+        {
+          "key": "ignore_space",
+          "label": "Ignore spaces",
+          "values": "true or false (default false)"
+        },
+        {
+          "key": "ignore_case",
+          "label": "Ignore upper and lower case",
+          "values": "true or false (default false)"
+        }
+      ]
+    },
+    {
+      "id": "regex-tester",
+      "name": "Regex Tester",
+      "summary": "Try a regular expression and see its matches, groups and replacements.",
+      "category": "Developer",
+      "input": "TEXT",
+      "files": null,
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "pattern",
+          "label": "Pattern",
+          "values": "text, such as (\\w+)@(\\w+\\.\\w+)"
+        },
+        {
+          "key": "replace",
+          "label": "Replace with",
+          "values": "text, such as $2"
+        },
+        {
+          "key": "i",
+          "label": "Ignore case (i)",
+          "values": "true or false (default false)"
+        },
+        {
+          "key": "m",
+          "label": "^ and $ match each line (m)",
+          "values": "true or false (default false)"
+        },
+        {
+          "key": "s",
+          "label": ". matches line breaks (s)",
+          "values": "true or false (default false)"
+        },
+        {
+          "key": "x",
+          "label": "Ignore spaces in the pattern (x)",
+          "values": "true or false (default false)"
+        }
+      ]
+    },
+    {
+      "id": "clean-links",
+      "name": "Clean Links",
+      "summary": "Remove tracking from links and skip redirects.",
+      "category": "Developer",
+      "input": "TEXT",
+      "files": null,
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "unwrap",
+          "label": "Skip redirect pages",
+          "values": "true or false (default true)"
+        }
+      ]
+    },
+    {
+      "id": "coordinate-picker",
+      "name": "Coordinate Picker",
+      "summary": "Pick a place on a map and copy its coordinates in eight formats.",
+      "category": "Developer",
+      "input": "TEXT | FILE…",
+      "files": [
+        "csv",
+        "txt"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "addresses",
+          "label": "Look up addresses online",
+          "values": "true or false (default false)"
+        }
+      ]
+    },
+    {
+      "id": "unicode-inspector",
+      "name": "Unicode Inspector",
+      "summary": "See every character by name, and find hidden or look-alike ones.",
+      "category": "Developer",
+      "input": "TEXT",
+      "files": null,
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "clean",
+          "label": "Remove hidden characters",
+          "values": "true or false (default false)"
+        }
+      ]
+    },
+    {
+      "id": "lorem-ipsum",
+      "name": "Lorem Ipsum",
+      "summary": "Fill a layout with dummy text of any length.",
+      "category": "Developer",
+      "input": "",
+      "files": null,
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "unit",
+          "label": "Unit",
+          "values": "paragraphs, sentences, words (default paragraphs)"
+        },
+        {
+          "key": "count",
+          "label": "How many",
+          "values": "1 to 1000 (default 3)"
+        },
+        {
+          "key": "format",
+          "label": "Format",
+          "values": "plain, html, markdown (default plain)"
+        },
+        {
+          "key": "classic",
+          "label": "Start with “Lorem ipsum”",
+          "values": "true or false (default true)"
+        }
+      ]
+    },
+    {
+      "id": "password-generator",
+      "name": "Password Generator",
+      "summary": "Get random passwords, or phrases that are easier to remember.",
+      "category": "Developer",
+      "input": "",
+      "files": null,
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "kind",
+          "label": "Kind",
+          "values": "random, phrase (default random)"
+        },
+        {
+          "key": "length",
+          "label": "Length",
+          "values": "8 to 128 (default 20), with --kind random"
+        },
+        {
+          "key": "capitals",
+          "label": "Capital letters",
+          "values": "true or false (default true), with --kind random"
+        },
+        {
+          "key": "digits",
+          "label": "Digits",
+          "values": "true or false (default true), with --kind random"
+        },
+        {
+          "key": "symbols",
+          "label": "Symbols",
+          "values": "true or false (default true), with --kind random"
+        },
+        {
+          "key": "clear",
+          "label": "Avoid look-alikes such as l and 1",
+          "values": "true or false (default true), with --kind random"
+        },
+        {
+          "key": "words",
+          "label": "Words",
+          "values": "3 to 12 (default 6), with --kind phrase"
+        },
+        {
+          "key": "separator",
+          "label": "Between words",
+          "values": "-,  , ., _ (default -), with --kind phrase"
+        },
+        {
+          "key": "number",
+          "label": "Add a capital and a digit",
+          "values": "true or false (default false), with --kind phrase"
+        },
+        {
+          "key": "count",
+          "label": "How many",
+          "values": "1 to 50 (default 1)"
+        }
+      ]
+    },
+    {
+      "id": "csv-json",
+      "name": "CSV, JSON & Markdown",
+      "summary": "Turn CSV, JSON and Markdown tables into each other.",
+      "category": "Developer",
+      "input": "TEXT | FILE…",
+      "files": [
+        "csv",
+        "tsv",
+        "json",
+        "md",
+        "txt"
+      ],
+      "appOnly": false,
+      "settings": [
+        {
+          "key": "to",
+          "label": "Convert to",
+          "values": "json, csv, tsv, markdown (default json)"
+        },
+        {
+          "key": "delimiter",
+          "label": "CSV separator",
+          "values": "auto, ,, ;, \t, | (default auto)"
+        },
+        {
+          "key": "header",
+          "label": "First row has the names",
+          "values": "true or false (default true)"
+        },
+        {
+          "key": "typed",
+          "label": "Recognize numbers and true/false",
+          "values": "true or false (default true)"
+        }
+      ]
+    }
+  ]
+}
