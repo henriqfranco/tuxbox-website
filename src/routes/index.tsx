@@ -9,19 +9,16 @@ import { Drawers } from '@/components/drawers'
 import { Terminal } from '@/components/terminal'
 import { Button } from '@/components/ui/button'
 import { downloads } from '@/lib/links'
+import { pageMeta } from '@/lib/meta'
 import { tools, version } from '@/lib/tools'
 import { cn } from '@/lib/utils'
 
 export const Route = createFileRoute('/')({
   head: () => ({
-    meta: [
-      { title: `TuxBox: ${tools.length} everyday tools in one app for Linux and Windows` },
-      {
-        name: 'description',
-        content:
-          'Trim a video, redact a PDF, transcribe a recording. TuxBox is a free, open source desktop app that does it on your computer, without uploading your files.',
-      },
-    ],
+    meta: pageMeta(
+      `TuxBox: ${tools.length} everyday tools in one app for Linux and Windows`,
+      'Trim a video, redact a PDF, transcribe a recording. TuxBox is a free, open source desktop app that does it on your computer, without uploading your files.',
+    ),
   }),
   component: Home,
 })

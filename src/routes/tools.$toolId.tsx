@@ -3,6 +3,7 @@ import { createFileRoute, Link, notFound } from '@tanstack/react-router'
 import { ToolList } from '@/components/drawers'
 import { Terminal } from '@/components/terminal'
 import { Button } from '@/components/ui/button'
+import { pageMeta } from '@/lib/meta'
 import { tools } from '@/lib/tools'
 
 export const Route = createFileRoute('/tools/$toolId')({
@@ -13,7 +14,7 @@ export const Route = createFileRoute('/tools/$toolId')({
   head: ({ params }) => {
     const tool = tools.find(({ id }) => id === params.toolId)
     return {
-      meta: tool && [{ title: `${tool.name} | TuxBox` }, { name: 'description', content: tool.summary }],
+      meta: tool && pageMeta(`${tool.name} | TuxBox`, tool.summary),
     }
   },
   component: ToolPage,

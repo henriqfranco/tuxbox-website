@@ -3,9 +3,10 @@ import archivo from '@fontsource-variable/archivo/files/archivo-latin-wdth-norma
 import ubuntu from '@fontsource-variable/ubuntu-sans/files/ubuntu-sans-latin-wght-normal.woff2?url'
 import type { ReactNode } from 'react'
 
+import share from '@/assets/share.png'
 import { ToolSearch } from '@/components/tool-search'
 import { Button } from '@/components/ui/button'
-import { repository } from '@/lib/links'
+import { repository, site } from '@/lib/links'
 
 import appCss from '../styles.css?url'
 
@@ -15,6 +16,17 @@ export const Route = createRootRoute({
       { charSet: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
       { name: 'theme-color', content: '#1d2732' },
+      // The preview that chats and social media show for a link to any page.
+      { property: 'og:site_name', content: 'TuxBox' },
+      { property: 'og:type', content: 'website' },
+      { property: 'og:image', content: site + share },
+      { property: 'og:image:width', content: '1200' },
+      { property: 'og:image:height', content: '630' },
+      {
+        property: 'og:image:alt',
+        content: 'TuxBox: the tools you keep searching the web for, in one app. Free and open source, for Linux and Windows.',
+      },
+      { name: 'twitter:card', content: 'summary_large_image' },
     ],
     links: [
       { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
