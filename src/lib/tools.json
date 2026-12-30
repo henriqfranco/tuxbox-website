@@ -1,11 +1,54 @@
 {
   "version": "0.2.0",
+  "categories": [
+    {
+      "name": "Video",
+      "summary": "Cut, convert and compress clips",
+      "icon": "Clapperboard"
+    },
+    {
+      "name": "Audio",
+      "summary": "Voice notes, music and sound from videos",
+      "icon": "AudioLines"
+    },
+    {
+      "name": "Images",
+      "summary": "Edit many pictures at once, or one by hand",
+      "icon": "Image"
+    },
+    {
+      "name": "Docs",
+      "summary": "PDFs, scans, forms and office files",
+      "icon": "FileText"
+    },
+    {
+      "name": "Text & Speech",
+      "summary": "Speech, scans and long documents as text",
+      "icon": "Quote"
+    },
+    {
+      "name": "Files",
+      "summary": "Rename, sort and pack files",
+      "icon": "Folder"
+    },
+    {
+      "name": "System",
+      "summary": "Disk space, battery, apps and settings",
+      "icon": "MonitorCog"
+    },
+    {
+      "name": "Developer",
+      "summary": "JSON, hashes, tokens and other small helpers",
+      "icon": "SquareTerminal"
+    }
+  ],
   "tools": [
     {
       "id": "download-video",
       "name": "Download Video",
       "summary": "Download from YouTube, X, TikTok and many other sites.",
       "category": "Video",
+      "icon": "CloudDownload",
       "input": "TEXT",
       "files": null,
       "appOnly": false,
@@ -32,6 +75,7 @@
       "name": "Burn In Subtitles",
       "summary": "Write captions into the picture, from an SRT file or from speech.",
       "category": "Video",
+      "icon": "Captions",
       "input": "FILE",
       "files": [
         "mp4",
@@ -88,6 +132,7 @@
       "name": "Change Speed",
       "summary": "Play a video at another speed, with voices at their normal pitch.",
       "category": "Video",
+      "icon": "Gauge",
       "input": "FILE…",
       "files": [
         "mp4",
@@ -129,6 +174,7 @@
       "name": "Extract Frames",
       "summary": "Get single pictures out of a video.",
       "category": "Video",
+      "icon": "Film",
       "input": "FILE…",
       "files": [
         "mp4",
@@ -185,6 +231,7 @@
       "name": "Record Screen",
       "summary": "Film a display, a window or part of the screen, with sound.",
       "category": "Video",
+      "icon": "ScreenShare",
       "input": "",
       "files": null,
       "appOnly": true,
@@ -231,6 +278,7 @@
       "name": "Compress Video",
       "summary": "Make videos take much less space with little visible difference.",
       "category": "Video",
+      "icon": "Shrink",
       "input": "FILE…",
       "files": [
         "mp4",
@@ -282,6 +330,7 @@
       "name": "Convert Video",
       "summary": "Convert between MP4, MOV, WebM and M4V.",
       "category": "Video",
+      "icon": "FileVideoCamera",
       "input": "FILE…",
       "files": [
         "mp4",
@@ -328,6 +377,7 @@
       "name": "Resize Video",
       "summary": "Give videos a new width and height.",
       "category": "Video",
+      "icon": "Proportions",
       "input": "FILE…",
       "files": [
         "mp4",
@@ -379,6 +429,7 @@
       "name": "Crop & Rotate Video",
       "summary": "Cut off the edges of a video, turn it or mirror it.",
       "category": "Video",
+      "icon": "Crop",
       "input": "FILE",
       "files": [
         "mp4",
@@ -430,6 +481,7 @@
       "name": "Media Info",
       "summary": "Look inside a file: codec, resolution, bitrate, tags and more.",
       "category": "Video",
+      "icon": "Info",
       "input": "FILE…",
       "files": [
         "mp4",
@@ -472,6 +524,7 @@
       "name": "Trim Video",
       "summary": "Keep one part of a video, in its original quality.",
       "category": "Video",
+      "icon": "Scissors",
       "input": "FILE",
       "files": [
         "mp4",
@@ -508,6 +561,7 @@
       "name": "Merge Videos",
       "summary": "Play clips one after another in a single file.",
       "category": "Video",
+      "icon": "Combine",
       "input": "FILE…",
       "files": [
         "mp4",
@@ -539,6 +593,7 @@
       "name": "Mute Video",
       "summary": "Take the sound out and leave the picture untouched.",
       "category": "Video",
+      "icon": "VolumeOff",
       "input": "FILE…",
       "files": [
         "mp4",
@@ -564,6 +619,7 @@
       "name": "Replace Audio",
       "summary": "Give a video other sound, or mix something in with its own.",
       "category": "Video",
+      "icon": "Music3",
       "input": "FILE",
       "files": [
         "mp4",
@@ -605,6 +661,7 @@
       "name": "Video to GIF",
       "summary": "Make smooth GIFs with good colors from a clip.",
       "category": "Video",
+      "icon": "ImagePlay",
       "input": "FILE…",
       "files": [
         "mp4",
@@ -661,6 +718,7 @@
       "name": "Clean Up Audio",
       "summary": "Take hiss, hum and background noise out of speech.",
       "category": "Audio",
+      "icon": "AudioWaveform",
       "input": "FILE…",
       "files": [
         "mp4",
@@ -718,6 +776,7 @@
       "name": "Record Audio",
       "summary": "Make a voice recording, and get it as text if you like.",
       "category": "Audio",
+      "icon": "Mic",
       "input": "",
       "files": null,
       "appOnly": true,
@@ -739,6 +798,7 @@
       "name": "Trim Audio",
       "summary": "Keep the piece you want and drop the rest.",
       "category": "Audio",
+      "icon": "Scissors",
       "input": "FILE",
       "files": [
         "mp3",
@@ -777,6 +837,7 @@
       "name": "Extract Audio",
       "summary": "Get the sound of a video as its own file.",
       "category": "Audio",
+      "icon": "AudioLines",
       "input": "FILE…",
       "files": [
         "mp4",
@@ -813,6 +874,7 @@
       "name": "Convert Audio",
       "summary": "Convert between MP3, M4A, WAV, FLAC and AIFF.",
       "category": "Audio",
+      "icon": "FileMusic",
       "input": "FILE…",
       "files": [
         "mp4",
@@ -865,6 +927,7 @@
       "name": "Screenshot",
       "summary": "Take a picture of an area, a window, a display or a long page.",
       "category": "Images",
+      "icon": "Camera",
       "input": "",
       "files": null,
       "appOnly": true,
@@ -906,6 +969,7 @@
       "name": "Blur Faces",
       "summary": "Hide every face in a photo behind a blur, pixels or a black box.",
       "category": "Images",
+      "icon": "ScanFace",
       "input": "FILE…",
       "files": [
         "jpg",
@@ -948,6 +1012,7 @@
       "name": "Beautify Screenshot",
       "summary": "Put a screenshot on a soft background, with a shadow around it.",
       "category": "Images",
+      "icon": "Sparkles",
       "input": "FILE…",
       "files": [
         "jpg",
@@ -1015,6 +1080,7 @@
       "name": "Remove Background",
       "summary": "Separate people and things from what is behind them.",
       "category": "Images",
+      "icon": "Eraser",
       "input": "FILE…",
       "files": [
         "jpg",
@@ -1062,6 +1128,7 @@
       "name": "Convert Images",
       "summary": "Convert between JPEG, PNG, HEIC, TIFF, WebP and AVIF.",
       "category": "Images",
+      "icon": "Images",
       "input": "FILE…",
       "files": [
         "jpg",
@@ -1109,6 +1176,7 @@
       "name": "Compress Images",
       "summary": "Make pictures take less space and still look the same.",
       "category": "Images",
+      "icon": "ImageDown",
       "input": "FILE…",
       "files": [
         "jpg",
@@ -1156,6 +1224,7 @@
       "name": "Resize Images",
       "summary": "Set a new size in percent or pixels, for many pictures at once.",
       "category": "Images",
+      "icon": "Scaling",
       "input": "FILE…",
       "files": [
         "jpg",
@@ -1223,6 +1292,7 @@
       "name": "Rotate Images",
       "summary": "Turn or mirror a whole batch of pictures.",
       "category": "Images",
+      "icon": "RotateCwSquare",
       "input": "FILE…",
       "files": [
         "jpg",
@@ -1270,6 +1340,7 @@
       "name": "Remove Metadata",
       "summary": "Delete where, when and with which camera a photo was taken.",
       "category": "Images",
+      "icon": "MapPinOff",
       "input": "FILE…",
       "files": [
         "jpg",
@@ -1307,6 +1378,7 @@
       "name": "Color Picker",
       "summary": "Get the color under the pointer as HEX, RGB, HSL or code.",
       "category": "Images",
+      "icon": "Pipette",
       "input": "FILE",
       "files": [
         "jpg",
@@ -1338,6 +1410,7 @@
       "name": "Redact Image",
       "summary": "Hide parts of a picture so that nobody can bring them back.",
       "category": "Images",
+      "icon": "SquareDashed",
       "input": "FILE",
       "files": [
         "jpg",
@@ -1380,6 +1453,7 @@
       "name": "Annotate Screenshot",
       "summary": "Point things out with arrows, boxes, text and numbers.",
       "category": "Images",
+      "icon": "PenTool",
       "input": "FILE",
       "files": [
         "jpg",
@@ -1411,6 +1485,7 @@
       "name": "Watermark",
       "summary": "Mark photos, PDFs and videos with your name or logo.",
       "category": "Images",
+      "icon": "Stamp",
       "input": "FILE…",
       "files": [
         "jpg",
@@ -1479,6 +1554,7 @@
       "name": "Scan Document",
       "summary": "Turn photos of paper into one clean, straightened PDF.",
       "category": "Docs",
+      "icon": "ScanLine",
       "input": "FILE…",
       "files": [
         "jpg",
@@ -1531,6 +1607,7 @@
       "name": "Redact PDF",
       "summary": "Black out text or areas, and delete what was underneath.",
       "category": "Docs",
+      "icon": "Highlighter",
       "input": "FILE",
       "files": [
         "pdf"
@@ -1549,6 +1626,7 @@
       "name": "Fill & Flatten Forms",
       "summary": "Fill in PDF forms, make flat ones fillable, and flatten the answers.",
       "category": "Docs",
+      "icon": "TextCursorInput",
       "input": "FILE…",
       "files": [
         "pdf"
@@ -1561,6 +1639,7 @@
       "name": "Make PDF Searchable",
       "summary": "Read scanned pages, so their text can be searched and copied.",
       "category": "Docs",
+      "icon": "FileSearch",
       "input": "FILE…",
       "files": [
         "pdf"
@@ -1584,6 +1663,7 @@
       "name": "PDF to Word",
       "summary": "Get an editable DOCX that keeps headings and lists.",
       "category": "Docs",
+      "icon": "FileType",
       "input": "FILE…",
       "files": [
         "pdf"
@@ -1617,6 +1697,7 @@
       "name": "Sign PDF",
       "summary": "Put a drawn or typed signature anywhere on a page.",
       "category": "Docs",
+      "icon": "Signature",
       "input": "FILE",
       "files": [
         "pdf"
@@ -1629,6 +1710,7 @@
       "name": "Merge PDFs",
       "summary": "Put PDFs and pictures together in one file.",
       "category": "Docs",
+      "icon": "Combine",
       "input": "FILE…",
       "files": [
         "pdf",
@@ -1663,6 +1745,7 @@
       "name": "Split PDF",
       "summary": "Make several files out of one, by page or by range.",
       "category": "Docs",
+      "icon": "Split",
       "input": "FILE…",
       "files": [
         "pdf"
@@ -1691,6 +1774,7 @@
       "name": "Organize PDF",
       "summary": "Move, turn and delete pages while you look at them.",
       "category": "Docs",
+      "icon": "LayoutGrid",
       "input": "FILE",
       "files": [
         "pdf"
@@ -1709,6 +1793,7 @@
       "name": "Delete Pages",
       "summary": "Take pages out and keep the rest.",
       "category": "Docs",
+      "icon": "FileMinus",
       "input": "FILE",
       "files": [
         "pdf"
@@ -1727,6 +1812,7 @@
       "name": "Extract Pages",
       "summary": "Copy some of the pages into a file of their own.",
       "category": "Docs",
+      "icon": "FileOutput",
       "input": "FILE",
       "files": [
         "pdf"
@@ -1750,6 +1836,7 @@
       "name": "Images to PDF",
       "summary": "Put pictures into one PDF, each on a page.",
       "category": "Docs",
+      "icon": "FileImage",
       "input": "FILE…",
       "files": [
         "jpg",
@@ -1797,6 +1884,7 @@
       "name": "Crop PDF",
       "summary": "Cut the edges off pages, or keep only the label you want to print.",
       "category": "Docs",
+      "icon": "Crop",
       "input": "FILE…",
       "files": [
         "pdf"
@@ -1835,6 +1923,7 @@
       "name": "Compress PDF",
       "summary": "Shrink a PDF by saving its pictures at a lower quality.",
       "category": "Docs",
+      "icon": "Shrink",
       "input": "FILE…",
       "files": [
         "pdf"
@@ -1858,6 +1947,7 @@
       "name": "Add Password",
       "summary": "Lock a PDF, and choose whether it can be printed or copied.",
       "category": "Docs",
+      "icon": "Lock",
       "input": "FILE…",
       "files": [
         "pdf"
@@ -1886,6 +1976,7 @@
       "name": "Remove Password",
       "summary": "Unlock a PDF whose password you know.",
       "category": "Docs",
+      "icon": "LockOpen",
       "input": "FILE…",
       "files": [
         "pdf"
@@ -1904,6 +1995,7 @@
       "name": "PDF to Images",
       "summary": "Turn each page into a PNG, JPEG or HEIC picture.",
       "category": "Docs",
+      "icon": "GalleryVerticalEnd",
       "input": "FILE…",
       "files": [
         "pdf"
@@ -1927,6 +2019,7 @@
       "name": "Convert Documents",
       "summary": "Convert between DOCX, ODT, RTF, HTML, text and Markdown.",
       "category": "Docs",
+      "icon": "Repeat2",
       "input": "FILE…",
       "files": [
         "docx",
@@ -1953,6 +2046,7 @@
       "name": "Word to PDF",
       "summary": "Make PDFs from DOCX, ODT, RTF and text files.",
       "category": "Docs",
+      "icon": "FileText",
       "input": "FILE…",
       "files": [
         "docx",
@@ -1979,6 +2073,7 @@
       "name": "PowerPoint to PDF",
       "summary": "Make PDFs from presentations, with or without the notes.",
       "category": "Docs",
+      "icon": "Presentation",
       "input": "FILE…",
       "files": [
         "pptx",
@@ -2002,6 +2097,7 @@
       "name": "Excel to PDF",
       "summary": "Make PDFs from XLSX, ODS and CSV files.",
       "category": "Docs",
+      "icon": "FileSpreadsheet",
       "input": "FILE…",
       "files": [
         "xlsx",
@@ -2025,6 +2121,7 @@
       "name": "Web Page to PDF",
       "summary": "Keep a copy of a website, split into pages or in one piece.",
       "category": "Docs",
+      "icon": "Globe",
       "input": "TEXT | FILE…",
       "files": [
         "html",
@@ -2053,6 +2150,7 @@
       "name": "Markdown to PDF",
       "summary": "Make neatly set PDFs from Markdown files.",
       "category": "Docs",
+      "icon": "Hash",
       "input": "FILE…",
       "files": [
         "md",
@@ -2078,6 +2176,7 @@
       "name": "Transcribe",
       "summary": "Get what is said in a recording or video as text, with times.",
       "category": "Text & Speech",
+      "icon": "AudioLines",
       "input": "FILE…",
       "files": [
         "mp4",
@@ -2125,6 +2224,7 @@
       "name": "Summarize",
       "summary": "Summarize text and documents with a language model on this computer.",
       "category": "Text & Speech",
+      "icon": "ListCollapse",
       "input": "TEXT | FILE…",
       "files": [
         "pdf",
@@ -2167,6 +2267,7 @@
       "name": "Extract Text",
       "summary": "Get the text out of pictures and scans.",
       "category": "Text & Speech",
+      "icon": "ScanText",
       "input": "FILE…",
       "files": [
         "pdf",
@@ -2196,6 +2297,7 @@
       "name": "Capture Text",
       "summary": "Copy text that can’t be selected, straight from the screen.",
       "category": "Text & Speech",
+      "icon": "ScanText",
       "input": "FILE…",
       "files": [
         "jpg",
@@ -2243,6 +2345,7 @@
       "name": "Translate",
       "summary": "Put text, documents and subtitles into another language.",
       "category": "Text & Speech",
+      "icon": "Languages",
       "input": "TEXT | FILE…",
       "files": [
         "pdf",
@@ -2285,6 +2388,7 @@
       "name": "Text to Speech",
       "summary": "Have text, documents and PDFs read aloud, or save it as audio.",
       "category": "Text & Speech",
+      "icon": "Speech",
       "input": "TEXT | FILE…",
       "files": [
         "pdf",
@@ -2332,6 +2436,7 @@
       "name": "Ask a Document",
       "summary": "Ask about a document. The answers name the pages they come from.",
       "category": "Text & Speech",
+      "icon": "MessageCircleQuestionMark",
       "input": "FILE",
       "files": [
         "pdf",
@@ -2364,6 +2469,7 @@
       "name": "Word Counter",
       "summary": "See how long a text is, in words, characters and sentences.",
       "category": "Text & Speech",
+      "icon": "WholeWord",
       "input": "TEXT | FILE…",
       "files": [
         "pdf",
@@ -2390,6 +2496,7 @@
       "name": "Case Converter",
       "summary": "Switch between UPPERCASE, Title Case, camelCase, snake_case and more.",
       "category": "Text & Speech",
+      "icon": "CaseSensitive",
       "input": "TEXT",
       "files": null,
       "appOnly": false,
@@ -2400,6 +2507,7 @@
       "name": "QR Code",
       "summary": "Make a code for a link, text or Wi-Fi, or read one from a picture.",
       "category": "Files",
+      "icon": "QrCode",
       "input": "TEXT | FILE…",
       "files": [
         "jpg",
@@ -2482,6 +2590,7 @@
       "name": "Batch Rename",
       "summary": "Give many files new names, and look them over before you apply them.",
       "category": "Files",
+      "icon": "TextCursor",
       "input": "FILE…",
       "files": [],
       "appOnly": false,
@@ -2553,6 +2662,7 @@
       "name": "Find Duplicates",
       "summary": "Find files with the same content and move the extra copies to the Trash.",
       "category": "Files",
+      "icon": "Copy",
       "input": "FILE…",
       "files": [],
       "appOnly": false,
@@ -2589,6 +2699,7 @@
       "name": "Zip & Unzip",
       "summary": "Open ZIP, 7z, RAR, TAR and other archives, or create protected ones.",
       "category": "Files",
+      "icon": "FileArchive",
       "input": "FILE…",
       "files": [],
       "appOnly": false,
@@ -2620,6 +2731,7 @@
       "name": "Organize Downloads",
       "summary": "Sort your downloads into folders by website, kind or month.",
       "category": "Files",
+      "icon": "FolderTree",
       "input": "",
       "files": null,
       "appOnly": false,
@@ -2641,6 +2753,7 @@
       "name": "Network Speed Test",
       "summary": "Measure download, upload and how well calls hold up under load.",
       "category": "System",
+      "icon": "Gauge",
       "input": "",
       "files": null,
       "appOnly": false,
@@ -2651,6 +2764,7 @@
       "name": "Clipboard History",
       "summary": "Find and reuse what you copied: text, links, pictures and files.",
       "category": "System",
+      "icon": "ClipboardList",
       "input": "",
       "files": null,
       "appOnly": true,
@@ -2661,6 +2775,7 @@
       "name": "Storage Explorer",
       "summary": "Find out what your disk is full of, and clear out what you can.",
       "category": "System",
+      "icon": "ChartPie",
       "input": "",
       "files": null,
       "appOnly": false,
@@ -2677,6 +2792,7 @@
       "name": "Wi-Fi Password & QR",
       "summary": "Look up a saved Wi-Fi password, or let guests scan it as a code.",
       "category": "System",
+      "icon": "Wifi",
       "input": "",
       "files": null,
       "appOnly": false,
@@ -2693,6 +2809,7 @@
       "name": "Disk Speed Test",
       "summary": "Measure how fast a drive reads and writes, and what that’s good for.",
       "category": "System",
+      "icon": "HardDrive",
       "input": "",
       "files": null,
       "appOnly": false,
@@ -2714,6 +2831,7 @@
       "name": "Battery Health",
       "summary": "Check battery wear and cycles, and the charge of mice and headphones.",
       "category": "System",
+      "icon": "BatteryMedium",
       "input": "",
       "files": null,
       "appOnly": false,
@@ -2724,6 +2842,7 @@
       "name": "Keep Awake",
       "summary": "Don’t let this computer go to sleep for a while.",
       "category": "System",
+      "icon": "Coffee",
       "input": "",
       "files": null,
       "appOnly": true,
@@ -2755,6 +2874,7 @@
       "name": "Uninstall App",
       "summary": "Remove an app and the settings, caches and data it left.",
       "category": "System",
+      "icon": "Trash",
       "input": "",
       "files": null,
       "appOnly": true,
@@ -2765,6 +2885,7 @@
       "name": "Presentation Mode",
       "summary": "Hide icons, the dock and notifications while you share your screen.",
       "category": "System",
+      "icon": "Presentation",
       "input": "",
       "files": null,
       "appOnly": true,
@@ -2796,6 +2917,7 @@
       "name": "Clean Keyboard",
       "summary": "Lock the keyboard while you wipe it.",
       "category": "System",
+      "icon": "Keyboard",
       "input": "",
       "files": null,
       "appOnly": true,
@@ -2817,6 +2939,7 @@
       "name": "Dead Pixel Test",
       "summary": "Fill the screen with solid colors to find stuck pixels and dirt.",
       "category": "System",
+      "icon": "Monitor",
       "input": "",
       "files": null,
       "appOnly": true,
@@ -2827,6 +2950,7 @@
       "name": "Eject All Disks",
       "summary": "Safely remove every USB drive, card and disc at once.",
       "category": "System",
+      "icon": "Usb",
       "input": "",
       "files": null,
       "appOnly": false,
@@ -2843,6 +2967,7 @@
       "name": "Login & Background Items",
       "summary": "See what starts by itself, who put it there, and turn it off.",
       "category": "System",
+      "icon": "LogIn",
       "input": "",
       "files": null,
       "appOnly": true,
@@ -2853,6 +2978,7 @@
       "name": "Fix an App That Won’t Open",
       "summary": "Find out why a downloaded app doesn’t start, and fix it.",
       "category": "System",
+      "icon": "Wrench",
       "input": "FILE…",
       "files": [],
       "appOnly": false,
@@ -2863,6 +2989,7 @@
       "name": "Reset App Permissions",
       "summary": "Make apps ask again for the camera, location, screen and more.",
       "category": "System",
+      "icon": "ShieldCheck",
       "input": "",
       "files": null,
       "appOnly": false,
@@ -2884,6 +3011,7 @@
       "name": "Hidden Settings",
       "summary": "Useful desktop options that the Settings app doesn’t show.",
       "category": "System",
+      "icon": "SlidersHorizontal",
       "input": "",
       "files": null,
       "appOnly": true,
@@ -2894,6 +3022,7 @@
       "name": "Display Control",
       "summary": "Set brightness, contrast and volume on connected monitors.",
       "category": "System",
+      "icon": "Sun",
       "input": "",
       "files": null,
       "appOnly": true,
@@ -2904,6 +3033,7 @@
       "name": "Mouse Fixes",
       "summary": "Set scroll direction and speed separately for the mouse and touchpad.",
       "category": "System",
+      "icon": "Mouse",
       "input": "",
       "files": null,
       "appOnly": true,
@@ -2914,6 +3044,7 @@
       "name": "JSON Formatter",
       "summary": "Format, minify and check JSON. Errors show their line and column.",
       "category": "Developer",
+      "icon": "Braces",
       "input": "TEXT | FILE…",
       "files": [
         "json",
@@ -2940,6 +3071,7 @@
       "name": "Base64, Hex & Binary",
       "summary": "Encode and decode text and files as Base64, hex or binary.",
       "category": "Developer",
+      "icon": "Binary",
       "input": "TEXT | FILE…",
       "files": [],
       "appOnly": false,
@@ -2976,6 +3108,7 @@
       "name": "Hash Generator",
       "summary": "Make MD5 and SHA checksums, and check one you were given.",
       "category": "Developer",
+      "icon": "FingerprintPattern",
       "input": "TEXT | FILE…",
       "files": [],
       "appOnly": false,
@@ -2992,6 +3125,7 @@
       "name": "UUID Generator",
       "summary": "Create random or time-ordered UUIDs, or look inside an existing one.",
       "category": "Developer",
+      "icon": "IdCard",
       "input": "TEXT",
       "files": null,
       "appOnly": false,
@@ -3018,6 +3152,7 @@
       "name": "JWT Decoder",
       "summary": "Read the claims and dates in a token, and check its signature.",
       "category": "Developer",
+      "icon": "KeyRound",
       "input": "TEXT",
       "files": null,
       "appOnly": false,
@@ -3034,6 +3169,7 @@
       "name": "Timestamp Converter",
       "summary": "Convert between Unix time and readable dates in any time zone.",
       "category": "Developer",
+      "icon": "Clock",
       "input": "TEXT",
       "files": null,
       "appOnly": false,
@@ -3050,6 +3186,7 @@
       "name": "Diff Checker",
       "summary": "Compare two texts and see what changed, down to the word.",
       "category": "Developer",
+      "icon": "Diff",
       "input": "TEXT | FILE…",
       "files": [],
       "appOnly": false,
@@ -3076,6 +3213,7 @@
       "name": "Regex Tester",
       "summary": "Try a regular expression and see its matches, groups and replacements.",
       "category": "Developer",
+      "icon": "Regex",
       "input": "TEXT",
       "files": null,
       "appOnly": false,
@@ -3117,6 +3255,7 @@
       "name": "Clean Links",
       "summary": "Remove tracking from links and skip redirects.",
       "category": "Developer",
+      "icon": "Link",
       "input": "TEXT",
       "files": null,
       "appOnly": false,
@@ -3133,6 +3272,7 @@
       "name": "Coordinate Picker",
       "summary": "Pick a place on a map and copy its coordinates in eight formats.",
       "category": "Developer",
+      "icon": "MapPin",
       "input": "TEXT | FILE…",
       "files": [
         "csv",
@@ -3152,6 +3292,7 @@
       "name": "Unicode Inspector",
       "summary": "See every character by name, and find hidden or look-alike ones.",
       "category": "Developer",
+      "icon": "Omega",
       "input": "TEXT",
       "files": null,
       "appOnly": false,
@@ -3168,6 +3309,7 @@
       "name": "Lorem Ipsum",
       "summary": "Fill a layout with dummy text of any length.",
       "category": "Developer",
+      "icon": "TextAlignStart",
       "input": "",
       "files": null,
       "appOnly": false,
@@ -3199,6 +3341,7 @@
       "name": "Password Generator",
       "summary": "Get random passwords, or phrases that are easier to remember.",
       "category": "Developer",
+      "icon": "RectangleEllipsis",
       "input": "",
       "files": null,
       "appOnly": false,
@@ -3260,6 +3403,7 @@
       "name": "CSV, JSON & Markdown",
       "summary": "Turn CSV, JSON and Markdown tables into each other.",
       "category": "Developer",
+      "icon": "Table",
       "input": "TEXT | FILE…",
       "files": [
         "csv",

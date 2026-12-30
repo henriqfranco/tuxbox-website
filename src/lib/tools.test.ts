@@ -5,10 +5,10 @@ import { categories, opens, tools } from './tools.ts'
 
 test('every tool has an icon and a drawer', () => {
   for (const tool of tools) {
-    assert.ok(tool.icon, `${tool.id} needs an icon in tools.ts`)
+    assert.ok(tool.icon, `${tool.id} has no icon`)
     assert.ok(
       categories.some(({ name }) => name === tool.category),
-      `${tool.category} needs an entry in tools.ts`,
+      `there is no drawer called ${tool.category}`,
     )
   }
 })

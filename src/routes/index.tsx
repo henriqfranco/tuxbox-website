@@ -153,7 +153,8 @@ Valid JSON. 14 bytes before, 13 bytes now.`}
           </div>
           <p className="mt-16 max-w-[70ch] border-t border-white/25 pt-6">
             Some tools use other free programs, such as FFmpeg for video and LibreOffice for documents. When
-            one is missing, TuxBox tells you and offers to install it.
+            one is missing, TuxBox tells you and offers to install it. It also tells you about new versions, and
+            updates itself when you say so.
           </p>
         </div>
       </section>
@@ -168,6 +169,7 @@ const online = [
   ['Network speed test', 'Cloudflare'],
   ['Map and place search', 'OpenStreetMap'],
   ['Expanding short links', 'The link you ask about'],
+  ['Checking for a new version', 'GitHub, unless you switch it off'],
 ]
 
 function Screen(props: { image: string; alt: string; side: 'left' | 'right'; children: ReactNode }) {

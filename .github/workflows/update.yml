@@ -1,0 +1,40 @@
+name: Update to the newest TuxBox
+
+on:
+  schedule:
+    # shortcut: GitHub pauses this after 60 days without a commit here, start it from TuxBox's release job if that happens
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    # The system that TuxBox for Linux is built on. Older ones can't run it.
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          version=$(gh release view --json tagName --jq '.tagName[1:]')
+          if [ "$version" = "$(jq -r .version src/lib/tools.json)" ]; then exit; fi
+
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends libxkbcommon-x11-0
+          gh release download "v$version" --pattern '*-linux-x86_64.tar.gz' --output tuxbox.tar.gz
+          tar -xzf tuxbox.tar.gz -C "$RUNNER_TEMP"
+
+          npm install --global pnpm@12
+          pnpm install --frozen-lockfile
+          pnpm update-tools "$RUNNER_TEMP/TuxBox/tuxbox"
+          pnpm check
+          pnpm build
+
+          # Vercel deploys what is pushed.
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --all --message "Update to TuxBox $version"
+          git push
+        env:
+          GH_REPO: henriqfranco/tuxbox
+          GH_TOKEN: ${{ github.token }}

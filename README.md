@@ -17,13 +17,9 @@ On [Vercel](https://vercel.com/new), import this repository and deploy it. `verc
 
 ## After a release of TuxBox
 
-The tools, their settings and the version in the download links come from `src/lib/tools.json`. Update it from the new version:
+The site updates itself. Every hour, `.github/workflows/update.yml` looks for a new release. If there is one, it writes the version, the tools, their settings, icons and drawers to `src/lib/tools.json` and `src/lib/icons.ts`, runs the checks and pushes the result, which Vercel deploys. To not wait for it, start it from the Actions tab or with `gh workflow run update.yml`.
 
-```bash
-pnpm update-tools path/to/tuxbox
-```
-
-A new tool also needs an icon in `src/lib/tools.ts`. `pnpm check` says so if one is missing.
+The other text and the screenshots are written by hand. GitHub pauses the hourly check after 60 days without a commit here, and the Actions tab has a button to resume it.
 
 ## License
 

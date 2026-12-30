@@ -10,7 +10,7 @@ import { cn } from '@/lib/utils'
 
 const samples = ['holiday.mp4', 'invoice.pdf', 'portrait.jpg', 'interview.m4a', 'orders.csv']
 
-// These take four cells. With five of them, the grid has no gaps at any of its widths.
+// These take four cells. With five of them, 102 tools fill the last row at every width.
 const large = new Set([
   'trim-video',
   'remove-image-background',
